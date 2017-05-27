@@ -30,6 +30,12 @@
 * [Planejamento](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Planejamento-sprint-3)
 * [Resultados](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Resultados-sprint-3)
 
+* **_Sprint_ 4**
+
+* [Planejamento](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Planejamento-sprint-4)
+* [Resultados](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Resultados-sprint-4)
+
+
 ***
 ## Release 1
 
