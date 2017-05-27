@@ -9,7 +9,7 @@ Após a realização de um treinamento de testes em javascript, mais precisament
 |TS06 - Parser MatriculaWeb|:white_check_mark:|
 |US03 - Visualizar Informações de Edifício|:white_check_mark:|
 |US02 - Pesquisar Edifício|:white_check_mark:|
-|US07 - Cadastrar Salas|:white_check_mark:|
+|US07 - Cadastrar Salas|:x:|
 |US04 - Marcar Pontos de Trajeto|:white_check_mark:|
 |US12 - Cadastrar Departamentos|:x:|
 |US17 - Cadastro de Administradores|:x:|
