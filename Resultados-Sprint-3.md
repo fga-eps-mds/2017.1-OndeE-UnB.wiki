@@ -11,7 +11,7 @@ Algumas estórias não foram entregues por motivo de saúde dos membros envolvid
 | Histórias |  Status |
 | ------- |  :----: |
 |US05 - Marcar Trajeto de Acordo com Localização Atual|:white_check_mark:|
-|US09 - Editar Salas|:white_check_mark:|
+|US09 - Editar Salas|:x:|
 |US11 - Pesquisar Salas|:white_check_mark:|
 |US13 - Visualizar Departamentos|:white_check_mark:|
 |US14 - Excluir Departamentos|:white_check_mark:|
