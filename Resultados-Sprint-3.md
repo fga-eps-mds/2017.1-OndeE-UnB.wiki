@@ -17,6 +17,7 @@ Algumas estórias não foram entregues por motivo de saúde dos membros envolvid
 |US09 - Editar Salas|:x:|
 |US10 - Excluir Salas|:x:|
 |US11 - Pesquisar Salas|:white_check_mark:|
+|US12 - Cadastrar Departamentos|:white_check_mark:|
 |US13 - Visualizar Departamentos|:white_check_mark:|
 |US14 - Excluir Departamentos|:white_check_mark:|
 |US15 - Editar Departamentos|:white_check_mark:|
