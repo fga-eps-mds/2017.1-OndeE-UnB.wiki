@@ -12,9 +12,10 @@ Algumas estórias não foram entregues por motivo de saúde dos membros envolvid
 | ------- |  :----: |
 |US05 - Marcar Trajeto de Acordo com Localização Atual|:white_check_mark:|
 |US06 - Visualizar Informações do Trajeto |:white_check_mark:|
+|US07 - Cadastrar Salas|:x:|
 |US08 - Visualizar Salas|:x:|
 |US09 - Editar Salas|:x:|
-|US09 - Excluir Salas|:x:|
+|US10 - Excluir Salas|:x:|
 |US11 - Pesquisar Salas|:white_check_mark:|
 |US13 - Visualizar Departamentos|:white_check_mark:|
 |US14 - Excluir Departamentos|:white_check_mark:|
