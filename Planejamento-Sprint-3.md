@@ -42,6 +42,14 @@ Eu, como usuário, desejo informar minha informar minha localização atual ao c
    * testes de aceitação.
 
 ***
+#### US07 - Cadastrar Salas
+
+Eu, como administrador, desejo cadastrar salas do ICC, para que seja possível disponibilizar salas aos usuários.
+
+**Critérios de aceitação**
+*  testes de aceitação.
+*  desenhar no mapa
+*  indoor map
 
 #### US09 - Editar Salas
 
