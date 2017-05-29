@@ -9,9 +9,9 @@
 ***
 ## 1. Resumo
 
-* **Data do Início da Sprint:** 
-* **Data do Fim da Sprint:** 
-* **Pontos Planejados:** 
+* **Data do Início da Sprint:** 27/05/2017
+* **Data do Fim da Sprint:** 03/06/2017
+* **Pontos Planejados:** 34 pontos
 
 ## 2. Objetivo
 
@@ -19,9 +19,9 @@
 
 ## 3. Papéis
 
-* **Scrum Master:**
-* **Product Owner:** 
-* **Tracker:** 
+* **Scrum Master: Daniel Moura**
+* **Product Owner: Stéfane Souza** 
+* **Tracker: Alexandre Torres** 
 
 _Observação_: 
 
@@ -31,3 +31,4 @@ _Observação_:
 
 ## 5. Pareamento
 
+![Imgur](http://imgur.com/a/YUDFA)
