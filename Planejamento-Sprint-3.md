@@ -40,7 +40,10 @@ Desenvolvimento de um número maior de histórias, uma vez que os problemas que 
 * [__[US14]__ Excluir Departamentos](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/38)
 * [__[US15]__ Editar Departamentos](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/39)
 * [__[US16]__ Pesquisar Departamento](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/40)
-* [__[US16]__ Pesquisar Departamento](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/40)
+* [__[US18]__ Cadastrar Pontos de Acesso](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/42)
+* [__[US19]__ Visualizar Pontos de Acesso](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/43)
+* [__[US21]__ Cadastrar Bicicletário](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/45)
+* [__[US22]__ Visualizar Bicicletários](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/46)
 * [__[US16]__ Pesquisar Departamento](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/40)
 
 
