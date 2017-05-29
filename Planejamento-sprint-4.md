@@ -28,7 +28,7 @@ Realizar histórias críticas para o projeto que estão atrasadas de sprints ant
 * **Product Owner: Stéfane Souza** 
 * **Tracker: Alexandre Torres** 
 
-_Observação_: 
+_Observação_: Foi decidido voltar a sprint de 1 semana, pois mesmo com uma boa entrega de histórias na sprint de 2 semanas, percebemos que o grupo teria menos tempo de reação para alguns problemas. A sprint de 1 semana permitiu também uma maior integração da equipe com as reuniões semanais.
 
 ## 4. Sprint Backlog
 
