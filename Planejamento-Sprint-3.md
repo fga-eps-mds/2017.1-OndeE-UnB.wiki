@@ -38,8 +38,12 @@ Desenvolvimento de um número maior de histórias, uma vez que os problemas que 
 * [__[US11]__ Pesquisar Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/33)
 * [__[US13]__ Visualizar Departamentos](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/37)
 * [__[US14]__ Excluir Departamentos](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/38)
-* [__[US14]__ Excluir Departamentos](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/38)
-* [__[US14]__ Excluir Departamentos](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/38)
+* [__[US15]__ Editar Departamentos](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/39)
+* [__[US16]__ Pesquisar Departamento](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/40)
+* [__[US16]__ Pesquisar Departamento](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/40)
+* [__[US16]__ Pesquisar Departamento](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/40)
+
+
 
 
 #### **Histórias Técnicas**
