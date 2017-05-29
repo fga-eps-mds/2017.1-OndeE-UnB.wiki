@@ -32,11 +32,11 @@ Algumas estórias não foram entregues por motivo de saúde dos membros envolvid
 
 ### 3. Burndown Chart
 
-![Imgur](http://i.imgur.com/FdUHBjG.png)
+![Imgur](http://i.imgur.com/85ev3dS.png)
 
 ### 4. Velocity
 
-![Imgur](http://i.imgur.com/l6QVcUn.png)
+![Imgur](http://i.imgur.com/AvIpgcU.png)
 
 ### 5. Retrospectiva da Sprint
 
@@ -52,10 +52,10 @@ Algumas estórias não foram entregues por motivo de saúde dos membros envolvid
 
 ### 6. Métricas
 
-![Imgur](http://i.imgur.com/dhFPYWZ.png)
+![Imgur](http://i.imgur.com/78Y38Bz.png)
 
-![Imgur](http://i.imgur.com/jjUGNI6.png)
+![Imgur](http://i.imgur.com/5AWffCH.png)
 
-![Imgur](http://i.imgur.com/KkXXkN4.png)
+![Imgur](http://i.imgur.com/Rsvp0kl.png)
 
 ### 7. Quadro de Conhecimento
