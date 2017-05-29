@@ -30,66 +30,9 @@ O objetivo dessa Sprint é testar principalmente em javascript as dívidas da Sp
 
 #### **Histórias Técnicas**
 
-* **[TS06]** - Parser MatriculaWeb
+* [__[US12]__ Cadastrar Departamentos](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/36)
+* [__[US17]__ Cadastro de Administradores](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/41)
 
-Eu, como desenvolvedor, desejo obter informações sobre as salas onde as matérias são realizadas para salvar em um arquivo.
-
-* Critério de aceitação: 
-   * Arquivo com todas as matérias em uma sala, separadas por departamento.
-
-#### **Histórias de Usuário**
-
-* **[US03]** - Visualizar Informações de Edifício
-
-Eu, como usuário, desejo clicar sobre um ponto/edifício marcado no mapa para saber mais detalhes sobre o mesmo, como nome, telefone e outras informações.
-
-* Critério de aceitação: 
-   * Mostrar informações referentes ao edifício clicado. (OK!)
-   * Testes de aceitação em javascript.
-
-* **[US02]** - Pesquisar Edifício
-
-Eu como usuário, desejo consultar edifícios para que seja possível encontrá-los ao utilizar o mapa.
-
-* Critério de aceitação: 
-   * Auto-complete search.
-   * Testes de aceitação em javascript.
-
-* **[US07]** - Cadastrar Salas
-
-Eu, como administrador, desejo cadastrar salas do ICC, para que seja possível disponibilizar salas aos usuários.
-
-* Critérios de aceitação: 
-   * Desenhar no mapa.
-   * Indoor map.
-   * Testes de aceitação em javascript.
-
-* **[US04]** - Marcar Pontos de Trajeto
-
-Eu como usuário, desejo clicar no mapa em um ponto de partida e um ponto de destino, para que eu possa saber qual trajeto irei percorrer.
-
-* Critérios de aceitação: 
-   * Trajeto com partida e destino. (OK!)
-   * Trocar lib de trajetos por Leaflet RouteMachine + MapZen. (OK!)
-   * Corrigir UX/UI. (OK!)
-   * Adicionar menu de contexto para definir pontos de partida e chegada. (OK!)
-   * Testes de aceitação em javascript.
-
-* **[US12]** - Cadastrar Departamentos
-
-Eu, como administrador, desejo cadastrar departamentos para disponibilizar sua localização para os usuários.
-
-* Critérios de aceitação:
-   * Testes de aceitação em javascript.
-
-* **[US17]** - Cadastro de Administradores 
-
-Eu, como administrador, desejo ser o único que pode cadastrar outros administradores, para que os mesmos possam manter o sistema e impedir que qualquer um possa ter privilégios de administrador.
-
-* Critérios de aceitação:
-   * Cadastro de administrador apenas através da página de admin
-   * O layout da tela de cadastro de usuário administrador deve ser responsivo
-   * Devem haver testes. Caso os testes sejam em JavaScript eles devem ser de aceitação.
 
 ## 5. Pareamento
 
