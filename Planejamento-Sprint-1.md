@@ -27,52 +27,15 @@ _Observação_: Nessa Sprint 1, em especial, optou-se por manter o Product Owner
 
 ## 4. Sprint Backlog
 
-#### **Histórias Técnicas**
-
-* **[TS06]** - Parser MatriculaWeb
-
-Eu, como desenvolvedor, desejo obter informações sobre as salas onde as matérias são realizadas para salvar em um arquivo.
-
-* Critério de aceitação: 
-   * Arquivo com todas as matérias em uma sala, separadas por departamento.
-
 #### **Histórias de Usuário**
 
-* **[US03]** - Visualizar Informações de Edifício
+* [__[US03]__ Visualizar Informações de Edifício](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/24)
+* [__[US02]__ Pesquisar Edifício](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/23)
+* [__[US07]__ Cadastrar Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/26)
+* [__[US04]__ Refatorar Código](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/53)
 
-Eu, como usuário, desejo clicar sobre um ponto/edifício marcado no mapa para saber mais detalhes sobre o mesmo, como nome, telefone e outras informações.
-
-* Critério de aceitação: 
-   * Mostrar informações referentes ao edifício clicado.
-   * Testes de aceitação em javascript.
-
-* **[US02]** - Pesquisar Edifício
-
-Eu como usuário, desejo consultar edifícios para que seja possível encontrá-los ao utilizar o mapa.
-
-* Critério de aceitação: 
-   * Auto-complete search.
-   * Testes de aceitação em javascript.
-
-* **[US07]** - Cadastrar Salas
-
-Eu, como administrador, desejo cadastrar salas do ICC, para que seja possível disponibilizar salas aos usuários.
-
-* Critérios de aceitação: 
-   * Desenhar no mapa 
-   * Indoor map.
-   * Testes de aceitação em javascript.
-
-* **[US04]** - Marcar Pontos de Trajeto
-
-Eu como usuário, desejo clicar no mapa em um ponto de partida e um ponto de destino, para que eu possa saber qual trajeto irei percorrer.
-
-* Critérios de aceitação: 
-   * Trajeto com partida e destino
-   * Trocar lib de trajetos por Leaflet RouteMachine + MapZen
-   * Corrigir UX/UI
-   * Adicionar menu de contexto para definir pontos de partida e chegada
-   * Testes de aceitação em javascript.
+#### **Histórias Técnicas**
+* [__[TS06]__ Parser MatriculaWeb](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/pull/75)
 
 ## 5. Pareamento
 
