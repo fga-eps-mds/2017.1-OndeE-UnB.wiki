@@ -41,7 +41,7 @@ Após a realização de um treinamento de testes em javascript, mais precisament
 
 ### 7. Quadro de Conhecimento
 
-[![Captura de tela de 2017-05-30 13-46-55.png](https://s24.postimg.org/649v5c6ph/Captura_de_tela_de_2017-05-30_13-46-55.png)](https://postimg.org/image/wckzupqsx/)
+[![Captura de tela de 2017-05-30 13-48-23.png](https://s17.postimg.org/6akcn4c8f/Captura_de_tela_de_2017-05-30_13-48-23.png)](https://postimg.org/image/xxx217xez/)
 
 ###### Legenda
 
