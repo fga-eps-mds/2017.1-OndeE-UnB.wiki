@@ -37,3 +37,7 @@ Por não ter sido entregue nenhuma nova funcionalidade, optou-se por não coleta
 ###### Legenda
 
 [![Captura de tela de 2017-05-18 13-23-16.png](https://s24.postimg.org/d625j7q5h/Captura_de_tela_de_2017-05-18_13-23-16.png)](https://postimg.org/image/exv4e49i9/)
+
+### 8. Decisões e Comentários
+
+<p align=justify>Testes em javascript se tornaram um gargalo para o desenvolvimento das historias, não podemos retirar os testes pois isso não agrega valor ao cliente. Será incentivado que os membros procurem informações sobre testes em javascript e também deverá ser feito um treinamento para a equipe. Mesmo assim, foi reparado que o conhecimento dos integrantes começou a aumentar por outro lado os que achavam que sabiam determinado conteúdo atribuíram uma variação negativa de conhecimento em relação a Sprint passada, e isso é válido.
