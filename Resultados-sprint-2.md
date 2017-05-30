@@ -41,6 +41,12 @@ Após a realização de um treinamento de testes em javascript, mais precisament
 
 ### 7. Quadro de Conhecimento
 
+[![Captura de tela de 2017-05-30 13-46-55.png](https://s24.postimg.org/649v5c6ph/Captura_de_tela_de_2017-05-30_13-46-55.png)](https://postimg.org/image/wckzupqsx/)
+
+###### Legenda
+
+[![Captura de tela de 2017-05-18 13-23-16.png](https://s24.postimg.org/d625j7q5h/Captura_de_tela_de_2017-05-18_13-23-16.png)](https://postimg.org/image/exv4e49i9/)
+
 ### 8. Decisões e Comentários
 
 <p align=justify>Após ser dado o treinamento de Javascript as histórias que eram devidas começaram a serem entregues. Porém foi reparado problemas em relação a métricas de complexidade e linhas de código, com isso, será averiguado o arquivo routes.js. Pareamento foi um ponto forte nessa Sprint para completar as histórias e também os integrantes estão começando a se familiarizar com os testes de aceitação de javascript. Foi observado a necessidade de uma Sprint de duas semanas devido principalmente a sobrecarga de membros com outas matérias, o que também é valido para a terceira Sprint testar o que o grupo acha que irá funcionar. Foi estabelecido também um canal no Slack de Daily Meetings para substituir os dias que não podemos nos encontrar fisicamente, o que era um problema.
