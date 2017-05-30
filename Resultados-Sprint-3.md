@@ -59,3 +59,7 @@ Algumas estórias não foram entregues por motivo de saúde dos membros envolvid
 ![Imgur](http://i.imgur.com/Rsvp0kl.png)
 
 ### 7. Quadro de Conhecimento
+
+### 8. Decisões e Comentários
+
+<p align=justify>Colocar uma Sprint de duas semanas possibilitou a entrega de mais funcionalidades testadas. A equipe se mostrou mais evoluída para o desenvolvimento das histórias. A integração do time melhorou devido a membros de MDS assumirem papéis diferentes na equipe. Foi observado um gargalo para a entrega da história de Salas por questões de saúde, será alterado o pareamento dessas histórias. Será também atualizado os quadros físicos do grupo na próxima Sprint, que estavam desatualizados pois estavam sendo utilizados quadros virtuais.
