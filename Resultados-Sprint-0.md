@@ -48,3 +48,7 @@ Esse documento visa trazer os resultados da sprint 0, podendo assim servir de ap
 ###### Legenda
 
 [![Captura de tela de 2017-05-18 13-23-16.png](https://s24.postimg.org/d625j7q5h/Captura_de_tela_de_2017-05-18_13-23-16.png)](https://postimg.org/image/exv4e49i9/)
+
+### 8. Decisões e Comentários
+
+Tendo em vista a refatoração do código foi observado a partir do resultado de métricas uma melhora na manutenibilidade do código, adotando uma folha de estilo do grupo. Para a próxima Sprint vamos monitorar melhor o quadro de conhecimentos para o pareamento da equipe e planejar melhor a sprint pois a equipe ainda está se adaptando ao ágil. 
