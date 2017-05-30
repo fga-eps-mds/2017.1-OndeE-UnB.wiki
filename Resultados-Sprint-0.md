@@ -1,6 +1,6 @@
 ### 1. Relato da Sprint
 
-Esse documento visa trazer os resultados da sprint 0, podendo assim servir de aprendizado para as sprints que virão. A sprint 0 foi inteiramente técnica, uma sprint de adaptação dos membros para a nova tecnologia com o foco de refatoração. Ainda, foi planejada uma história técnica para a realização de testes em Javascript que não foi concluída, houve muita dificuldade com a tecnologia.
+<p align=justify>Esse documento visa trazer os resultados da sprint 0, podendo assim servir de aprendizado para as sprints que virão. A sprint 0 foi inteiramente técnica, uma sprint de adaptação dos membros para a nova tecnologia com o foco de refatoração. Ainda, foi planejada uma história técnica para a realização de testes em Javascript que não foi concluída, houve muita dificuldade com a tecnologia.
 
 ### 2. Resumo da Sprint
 
@@ -51,4 +51,4 @@ Esse documento visa trazer os resultados da sprint 0, podendo assim servir de ap
 
 ### 8. Decisões e Comentários
 
-Tendo em vista a refatoração do código foi observado a partir do resultado de métricas uma melhora na manutenibilidade do código, adotando uma folha de estilo do grupo. Para a próxima Sprint vamos monitorar melhor o quadro de conhecimentos para o pareamento da equipe e planejar melhor a sprint pois a equipe ainda está se adaptando ao ágil. 
+<p align=justify>Tendo em vista a refatoração do código foi observado a partir do resultado de métricas uma melhora na manutenibilidade do código, adotando uma folha de estilo do grupo. Para a próxima Sprint vamos monitorar melhor o quadro de conhecimentos para o pareamento da equipe e planejar melhor a sprint pois a equipe ainda está se adaptando ao ágil. 
