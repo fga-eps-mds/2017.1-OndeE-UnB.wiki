@@ -44,13 +44,10 @@ Desenvolvimento de um número maior de histórias, uma vez que os problemas que 
 * [__[US19]__ Visualizar Pontos de Acesso](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/43)
 * [__[US21]__ Cadastrar Bicicletário](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/45)
 * [__[US22]__ Visualizar Bicicletários](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/46)
-* [__[US16]__ Pesquisar Departamento](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/40)
+* [__[US23]__ Editar Bicicletário](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/47)
+* [__[US24]__ Remover Bicicletário](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/48)
+* [__[US25]__ Listar Administrador](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/49)
 
-
-
-
-#### **Histórias Técnicas**
-* [__[US07]__ Cadastrar Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/26)
 
 
 ## 5. Pareamento
