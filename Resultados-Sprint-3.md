@@ -52,11 +52,11 @@ Algumas estórias não foram entregues por motivo de saúde dos membros envolvid
 
 ### 6. Métricas
 
-![Imgur](http://i.imgur.com/78Y38Bz.png)
+![Imgur](http://i.imgur.com/H0VhlKo.png)
 
-![Imgur](http://i.imgur.com/5AWffCH.png)
+![Imgur](http://i.imgur.com/S22SXWN.png)
 
-![Imgur](http://i.imgur.com/Rsvp0kl.png)
+![Imgur](http://i.imgur.com/TGiQw4f.png)
 
 ### 7. Quadro de Conhecimento
 
