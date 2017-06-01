@@ -36,7 +36,7 @@ Algumas estórias não foram entregues por motivo de saúde dos membros envolvid
 
 ### 4. Velocity
 
-![Imgur](http://i.imgur.com/AvIpgcU.png)
+![Imgur](http://i.imgur.com/aDPABEm.png)
 
 ### 5. Retrospectiva da Sprint
 
