@@ -39,7 +39,7 @@ _Observação_: Foi decidido voltar a sprint de 1 semana, pois mesmo com uma boa
 * [__[US34]__ Compartilhar posição](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/69)
 
 
-#### **Histórias Técnicas**
+#### **Dívidas Técnicas**
 * [__[US07]__ Cadastrar Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/26)
 
 ## 5. Pareamento
