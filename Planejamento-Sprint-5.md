@@ -14,3 +14,27 @@ Em relação às métricas coletadas, tendo em vista que temos um arquivo no pro
 
 Em diversas validações que foram feitas do produto com usuários, uma das reclamações foi que o site era de difícil uso e 
  o usuário tinha dificuldade de encontrar algumas funcionalidades. Tendo isso em vista, foi criada uma nova história. [US38 - Tutorial](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/86)
+
+Tendo em vista a necessidade de testes e para mantermos uma boa cobertura de testes, criamos ainda duas outras histórias para refazer testes antigos que por alguma refatoração feita no código, não estão testando o códgio como deveriam. [TS11 - Refatorar Testes de Model e Controller](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/89) | [TS12 - Refatorar Teste de Javascript](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/91)
+
+* **Data do Início da Sprint:** 27/05/2017
+* **Data do Fim da Sprint:** 03/06/2017
+* **Pontos Planejados:** 
+   * Pontos de dívidas técnicas: 0 pontos
+   * Pontos adicionados: 0 pontos
+   * Pontos planejados: 34 pontos
+   * Pontuação total: 34 pontos
+
+## 2. Objetivo
+
+## 3. Papéis
+
+* **Scrum Master: Daniel Moura**
+* **Product Owner: Stéfane Souza** 
+* **Tracker: Alexandre Torres** 
+
+## 4. Sprint Backlog
+
+#### **Dívidas Técnicas**
+
+## 5. Pareamento
