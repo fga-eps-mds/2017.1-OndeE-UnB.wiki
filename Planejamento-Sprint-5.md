@@ -29,11 +29,31 @@ Tendo em vista a necessidade de testes e para mantermos uma boa cobertura de tes
 
 ## 3. Papéis
 
-* **Scrum Master: Daniel Moura**
-* **Product Owner: Stéfane Souza** 
-* **Tracker: Alexandre Torres** 
+* **Scrum Master: Rafael Rabetti**
+* **Product Owner: Sannya Arvelos** 
+* **Tracker: Eduardo Gomes** 
 
 ## 4. Sprint Backlog
+
+### Histórias de Usuário
+
+* [US38 - Tutorial ](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/86)
+
+* [US37 - Autocomplete no Formulário de Rotas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/72)
+
+* [US35 - Logo do Sistema](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/70)
+
+* [US28 - Disponibilizar dados MatriculaWeb](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/35)
+
+* [US40 - Traduzir instruções das rotas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/83)
+
+* [US39 - Visualizar Informações de Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/88)
+
+### Histórias Técnicas
+
+* [TS11 - Refatorar Testes de Model e Controller](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/89)
+
+* [TS10 - Refatorar Arquivo de Rotas (Js) ](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/87)
 
 #### **Dívidas Técnicas**
 
