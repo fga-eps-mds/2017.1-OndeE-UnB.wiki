@@ -62,3 +62,5 @@ Foi decidido que para essa _sprint_ teríamos uma metodologia de **TDD** no dese
 #### **Dívidas Técnicas**
 
 ## 5. Pareamento
+
+![Imgur](http://i.imgur.com/SVgVTvj.png)
