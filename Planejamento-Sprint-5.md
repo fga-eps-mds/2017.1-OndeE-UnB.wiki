@@ -27,6 +27,10 @@ Tendo em vista a necessidade de testes e para mantermos uma boa cobertura de tes
 
 ## 2. Objetivo
 
+Chegamos em um ponto do projeto que a maioria das histórias críticas e importantes já foram entregues, por isso o foco dessa _sprint_ é melhorar o que já foi feito.
+
+Foi decidido que para essa _sprint_ teríamos uma metodologia de **TDD** no desenvolvimento de algumas histórias. Adotamos assim, pois a equipe de gerência viu que seria uma ótima forma de agregar conhecimento para a equipe de desenvolvimento.
+
 ## 3. Papéis
 
 * **Scrum Master: Rafael Rabetti**
