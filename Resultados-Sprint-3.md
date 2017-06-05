@@ -59,6 +59,10 @@ Algumas estórias não foram entregues por motivo de saúde dos membros envolvid
 ![Imgur](http://i.imgur.com/TGiQw4f.png)
 
 ### 7. Quadro de Conhecimento
+[![Captura de tela de 2017-06-04 22-55-01.png](https://s9.postimg.org/y6lwjix1b/Captura_de_tela_de_2017-06-04_22-55-01.png)](https://postimg.org/image/5tqet2baz/)
+###### Legenda
+
+[![Captura de tela de 2017-05-18 13-23-16.png](https://s24.postimg.org/d625j7q5h/Captura_de_tela_de_2017-05-18_13-23-16.png)](https://postimg.org/image/exv4e49i9/)
 
 ### 8. Decisões e Comentários
 
