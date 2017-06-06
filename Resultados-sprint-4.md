@@ -12,7 +12,17 @@
 
 ### 5. Retrospectiva da Sprint
 
+| Pontos Positivos            | Pontos Negativos                | Pontos de Melhoria                                               |
+|--------------------|-----------------------|--------------------------------------|
+| Reuniões mais objetivas | Membros em semana de provas| Integrantes devem criar suas tasks |
+| Produtividade da equipe    | Cliente ausente   | Entrar em contato com o cliente novamente |
+| Maior integração da equipe | Choque de horários no pareamento| Melhorar as métricas |
+| Aumento de conhecimento da equipe | Dificuldade técnica  | Refatorar testes |
+| Scrum Master| Atraso no começo das histórias  | Validar mais coisas com os coaches |
+| Pareamento |  Membros doentes | Mais comprometimento com as Daily Meetings |
+| Facilidade no desenvolvimento das histórias|  Descoberta da refatoração do arquivo de rotas | Manter o time box |
 
+\
 ### 6. Métricas
 
 ### 7. Quadro de Conhecimento
