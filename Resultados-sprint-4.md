@@ -19,7 +19,7 @@
 | Maior integração da equipe | Choque de horários no pareamento| Melhorar as métricas |
 | Aumento de conhecimento da equipe | Dificuldade técnica  | Refatorar testes |
 | Scrum Master| Atraso no começo das histórias  | Validar mais coisas com os coaches |
-| Pareamento |  Membros doentes | Mais comprometimento com as Daily Meetings |
+| Pareamento |  Problemas nos testes de administrador | Mais comprometimento com as Daily Meetings |
 | Facilidade no desenvolvimento das histórias|  Descoberta da refatoração do arquivo de rotas | Manter o time box |
 
 \
