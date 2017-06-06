@@ -8,6 +8,10 @@ Outra medida tomada durante essa sprint, foi a realização de chamadas durante 
 
 Outro aspecto interessante a ser citado, é que a equipe se sentiu mais motivada e interessada do que na sprint anterior. Isso ocorreu por uma série de motivos, alguns deles são: menos provas e trabalhos a serem entregues na semana e o sistema sendo produzido está muito mais próximo do que esperamos entregar para a release 2.
 
+Um aspecto negativo dessa sprint foi a ausência do cliente. Tentamos fazer contato com o Cliente, foram enviados diversos e-mails, mas ele não nos respondeu. Na próxima semana, tentaremos encontrá-lo presencialmente.
+
+Percebe-se, portanto, que apesar da ausência do cliente a sprint foi boa e a equipe se sente mais satisfeita.
+
 ### 2. Resumo da Sprint
 
 | Histórias |  Status |
@@ -34,7 +38,7 @@ Outro aspecto interessante a ser citado, é que a equipe se sentiu mais motivada
 | Pareamento |  Problemas nos testes de administrador | Mais comprometimento com as Daily Meetings |
 | Facilidade no desenvolvimento das histórias|  Descoberta da refatoração do arquivo de rotas | Manter o time box |
 
-\
+
 ### 6. Métricas
 
 ### 7. Quadro de Conhecimento
@@ -45,6 +49,6 @@ Outro aspecto interessante a ser citado, é que a equipe se sentiu mais motivada
 
 ### 7. Resultado do Questionário
 
-
+[![Screen Shot 2017-06-06 at 3.47.49 PM.png](https://s11.postimg.org/qo3wmyrcz/Screen_Shot_2017-06-06_at_3.47.49_PM.png)](https://postimg.org/image/ht32cg2kf/)
 
 ### 8. Decisões e Comentários
