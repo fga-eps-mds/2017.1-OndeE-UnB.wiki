@@ -10,6 +10,11 @@ Outro aspecto interessante a ser citado, é que a equipe se sentiu mais motivada
 
 ### 2. Resumo da Sprint
 
+| Histórias |  Status |
+| ------- |  :----: |
+|US0X - Descricao da historia|:white_check_mark:|
+|US0X - Descricao da historia|:x:|
+
 
 ### 3. Burndown Chart
 
