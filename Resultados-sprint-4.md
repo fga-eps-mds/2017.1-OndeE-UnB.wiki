@@ -1,5 +1,12 @@
 ### 1. Relato da Sprint
 
+Após ser realizado uma sprint de 2 semanas, decidiu-se voltar a realizar sprints semanais, isso porque a produtividade da equipe se demonstrou mais produtiva com sprints de uma semana.
+
+Acreditamos que a principal desvantagem de realizar uma sprint de uma semana seja o percentual do tempo gasto em reuniões (com relação ao tempo total dedicado a disciplina). Dessa forma, tentamos minimizar este impacto, controlando melhor a duração das reuniões.
+
+Outra medida tomada durante essa sprint, foi a realização de chamadas durante as reuniões, visto que um número significativo de integrantes estava faltando as reuniões. Apesar de a sprint ser mais curta, o grupo se integrou bem e se sentiu bem durante o desenvolvimento da sprint. 
+
+Outro aspecto interessante a ser citado, é que a equipe se sentiu mais motivada e interessada do que na sprint anterior. Isso ocorreu por uma série de motivos, alguns deles são: menos provas e trabalhos a serem entregues na semana e o sistema sendo produzido está muito mais próximo do que esperamos entregar para a release 2.
 
 ### 2. Resumo da Sprint
 
@@ -30,5 +37,9 @@
 ###### Legenda
 
 [![Captura de tela de 2017-05-18 13-23-16.png](https://s24.postimg.org/d625j7q5h/Captura_de_tela_de_2017-05-18_13-23-16.png)](https://postimg.org/image/exv4e49i9/)
+
+### 7. Resultado do Questionário
+
+
 
 ### 8. Decisões e Comentários
