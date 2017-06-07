@@ -41,6 +41,13 @@ Percebe-se, portanto, que apesar da ausência do cliente a sprint foi boa e a eq
 
 ### 6. Métricas
 
+![Imgur](http://i.imgur.com/YEdX04x.png)
+
+![Imgur](http://i.imgur.com/wrwXdQA.png)
+
+![Imgur](http://i.imgur.com/bf9Wm9H.png)
+![Imgur](http://i.imgur.com/lUng4Kx.png)
+
 ### 7. Quadro de Conhecimento
 [![Captura de tela de 2017-06-04 22-34-00.png](https://s16.postimg.org/muh46jyh1/Captura_de_tela_de_2017-06-04_22-34-00.png)](https://postimg.org/image/66pm423pd/)
 ###### Legenda
