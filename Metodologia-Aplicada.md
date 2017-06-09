@@ -8,7 +8,7 @@
 | Controlar o tempo das reuniões | Validar Histórias de Usuário | Coleta de Métricas da Sprint | Buscar o auto-gerenciamento |
 | Assegurar rotação do conhecimento | Auxiliar no planejamento das sprints | Gerenciar branches | Disseminar conhecimento |
 | Garantir a colaboração da equipe |  | Fazer merges de branches ao final da sprint |  |
-| Tirar obstáculos para o projeto |  |  |  |
+| Tirar obstáculos para o projeto |  | Retrospectiva da Sprint  |  |
 ### Reuniões Diárias
 
 #### Daily Meeting
