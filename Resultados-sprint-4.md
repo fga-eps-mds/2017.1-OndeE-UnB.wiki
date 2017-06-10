@@ -16,15 +16,22 @@ Percebe-se, portanto, que apesar da ausência do cliente a sprint foi boa e a eq
 
 | Histórias |  Status |
 | ------- |  :----: |
-|US0X - Descricao da historia|:white_check_mark:|
-|US0X - Descricao da historia|:x:|
+|[US27] Checkbox para Filtrar Locais|:white_check_mark:|
+|[US30] Melhorar Responsividade e Sidebar|:white_check_mark:|
+|[US33] Adição da Navbar|:white_check_mark:|
+|[US34] Compartilhar posição|:white_check_mark:|
+|[US07] Cadastrar Salas|:white_check_mark:|
+|[US31] Cadastrar Plantas de Edifícios|:x:|
+
 
 
 ### 3. Burndown Chart
 
+![Imgur](http://i.imgur.com/d1vZiFD.png)
 
 ### 4. Velocity
 
+![Imgur](http://i.imgur.com/xyZycY0.png)
 
 ### 5. Retrospectiva da Sprint
 
