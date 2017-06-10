@@ -11,7 +11,11 @@
 
 * **Data do Início da Sprint:** 22/04/2017
 * **Data do Fim da Sprint:** 29/04/2017
-* **Pontos Planejados:** 30
+* **Pontuação da Sprint**
+   * Pontos de dívida técnica: 0 pontos
+   * Pontos adicionados: 0 pontos
+   * Pontos planejados: 30 pontos
+   * Pontuação total: 30 pontos
 
 ## 2. Objetivo
 
