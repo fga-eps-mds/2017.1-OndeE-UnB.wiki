@@ -52,7 +52,7 @@ O objetivo dessa _sprint_ é fazer todas as últimas entregas de valor. As hist�
 
 ### Histórias Técnicas
 
-_____
+-
 
 #### **Dívidas Técnicas**
 
