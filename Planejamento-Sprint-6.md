@@ -52,6 +52,8 @@ O objetivo dessa _sprint_ é fazer todas as últimas entregas de valor. As hist�
 
 ### Histórias Técnicas
 
+---
+
 #### **Dívidas Técnicas**
 
 * (US31 - Cadastrar Plantas de Edifícios )[https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/66]
