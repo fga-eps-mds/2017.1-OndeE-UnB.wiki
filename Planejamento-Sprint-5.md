@@ -41,17 +41,17 @@ Foi decidido que para essa _sprint_ teríamos uma metodologia de **TDD** no dese
 
 ### Histórias de Usuário
 
-* [_[US38]_ Tutorial ](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/86)
-* [_[US37]_ Autocomplete no Formulário de Rotas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/72)
-* [_[US35]_ Logo do Sistema](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/70)
-* [_[US28]_ Disponibilizar dados MatriculaWeb](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/35)
-* [_[US40]_ Traduzir instruções das rotas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/83)
-* [_[US39]_ Visualizar Informações de Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/88)
+* [__[US38]__ Tutorial ](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/86)
+* [__[US37]__ Autocomplete no Formulário de Rotas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/72)
+* [__[US35]__ Logo do Sistema](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/70)
+* [__[US28]__ Disponibilizar dados MatriculaWeb](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/35)
+* [__[US40]__ Traduzir instruções das rotas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/83)
+* [__[US39]__ Visualizar Informações de Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/88)
 
 ### Histórias Técnicas
 
-* [_[TS11]_ Refatorar Testes de Model e Controller](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/89)
-* [_[TS10]_ Refatorar Arquivo de Rotas (Js) ](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/87)
+* [__[TS11]__ Refatorar Testes de Model e Controller](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/89)
+* [__[TS10]__ Refatorar Arquivo de Rotas (Js) ](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/87)
 
 #### **Dívidas Técnicas**
 
