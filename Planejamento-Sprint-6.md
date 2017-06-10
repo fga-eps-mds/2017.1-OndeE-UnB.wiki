@@ -16,7 +16,7 @@ Optamos por realizar uma _sprint_ com uma duração maior porque teremos feriado
 
 * **Data do Início da Sprint:** 10/05/2017
 * **Data do Fim da Sprint:** 19/06/2017
-* **Pontos Planejados:** 
+* **Pontuação:** 
    * Pontos de dívidas técnicas: 8 pontos
    * Pontos adicionados: 0 pontos
    * Pontos planejados: 22 pontos
