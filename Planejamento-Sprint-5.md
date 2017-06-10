@@ -19,7 +19,7 @@ Tendo em vista a necessidade de testes e para mantermos uma boa cobertura de tes
 
 * **Data do Início da Sprint:** 27/05/2017
 * **Data do Fim da Sprint:** 03/06/2017
-* **Pontos Planejados:** 
+* **Pontuação:** 
    * Pontos de dívidas técnicas: 0 pontos
    * Pontos adicionados: 0 pontos
    * Pontos planejados: 34 pontos
