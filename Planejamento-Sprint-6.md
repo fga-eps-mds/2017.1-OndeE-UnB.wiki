@@ -36,19 +36,19 @@ O objetivo dessa _sprint_ é fazer todas as últimas entregas de valor. As hist�
 
 ### Histórias de Usuário
 
-* (US44 - Nome prédios e salas)[https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/108]
+* [US44 - Nome prédios e salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/108)
 
-* (US45 - Form para reportar bug)[https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/109]
+* [US45 - Form para reportar bug](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/109)
 
-* (US43 - Proteção de Erro (Confirmação))[https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/105]
+* [US43 - Proteção de Erro (Confirmação)](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/105)
 
-* (US42 - Notificação)[https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/104]
+* [US42 - Notificação](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/104)
 
-* (US41 - Identificar Edifício por Imagem (Clique))[https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/103]
+* [US41 - Identificar Edifício por Imagem (Clique)](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/103)
 
-* (US43 - Estilização do mapa)[https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/107]
+* [US43 - Estilização do mapa](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/107)
 
-* (US01 - Inserir Edifícios Reais)[https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/34]
+* [US01 - Inserir Edifícios Reais](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/34)
 
 ### Histórias Técnicas
 
