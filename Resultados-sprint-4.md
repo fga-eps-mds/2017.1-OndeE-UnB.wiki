@@ -27,11 +27,11 @@ Percebe-se, portanto, que apesar da ausência do cliente a sprint foi boa e a eq
 
 ### 3. Burndown Chart
 
-![Imgur](http://i.imgur.com/d1vZiFD.png)
+![Imgur](http://i.imgur.com/J6GP1gP.png)
 
 ### 4. Velocity
 
-![Imgur](http://i.imgur.com/xyZycY0.png)
+![Imgur](http://i.imgur.com/VzRx1cI.png)
 
 ### 5. Retrospectiva da Sprint
 
