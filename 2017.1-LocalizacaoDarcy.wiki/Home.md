@@ -1,7 +1,8 @@
 # Onde É? UnB
 
-![Imgur](http://i.imgur.com/E8kRNYw.jpg)
-<!---![Imgur](http://i.imgur.com/MXSzQCq.jpg) old logo--->
+<p align="center">
+<img width="400"src="https://s11.postimg.org/wvguvenmb/Captura_de_tela_de_2017-06-05_17-22-56.png"></a>
+</p>
 
 Acompanhe o nosso projeto de perto ;)
 
