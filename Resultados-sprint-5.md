@@ -5,6 +5,14 @@
 
 | Histórias |  Status |
 | ------- |  :----: |
+|[US38] Tutorial||
+|[US37] Autocomplete no Formulário de Rotas||
+|[US35] Logo do Sistema||
+|[US28] Disponibilizar dados MatriculaWeb||
+|[US40] Traduzir instruções das rotas||
+|[US39] Visualizar Informações de Salas||
+|[TS11] Refatorar Testes de Model e Controller||
+|[TS10] Refatorar Arquivo de Rotas (Js)||
 
 
 
