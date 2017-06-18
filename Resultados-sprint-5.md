@@ -19,9 +19,11 @@
 
 ### 3. Burndown Chart
 
-
+![Imgur](http://imgur.com/RaFoI9o)
 
 ### 4. Velocity
+
+![Imgur](http://imgur.com/CFemjvX)
 
 
 
