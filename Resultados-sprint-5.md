@@ -5,14 +5,14 @@
 
 | Histórias |  Status |
 | ------- |  :----: |
-|[US38] Tutorial||
-|[US37] Autocomplete no Formulário de Rotas||
-|[US35] Logo do Sistema||
-|[US28] Disponibilizar dados MatriculaWeb||
-|[US40] Traduzir instruções das rotas||
-|[US39] Visualizar Informações de Salas||
-|[TS11] Refatorar Testes de Model e Controller||
-|[TS10] Refatorar Arquivo de Rotas (Js)||
+|[US38] Tutorial|:white_check_mark:|
+|[US37] Autocomplete no Formulário de Rotas|:white_check_mark:|
+|[US35] Logo do Sistema|:white_check_mark:|
+|[US28] Disponibilizar dados MatriculaWeb|:white_check_mark:|
+|[US40] Traduzir instruções das rotas|:white_check_mark:|
+|[US39] Visualizar Informações de Salas|:white_check_mark:|
+|[TS11] Refatorar Testes de Model e Controller|:x:|
+|[TS10] Refatorar Arquivo de Rotas (Js)|:white_check_mark:|
 
 
 
