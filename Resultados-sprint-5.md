@@ -5,29 +5,37 @@
 
 | Histórias |  Status |
 | ------- |  :----: |
-|[US38] Tutorial|:white_check_mark:|
-|[US37] Autocomplete no Formulário de Rotas|:white_check_mark:|
-|[US35] Logo do Sistema|:white_check_mark:|
-|[US28] Disponibilizar dados MatriculaWeb|:white_check_mark:|
-|[US40] Traduzir instruções das rotas|:white_check_mark:|
-|[US39] Visualizar Informações de Salas|:white_check_mark:|
-|[TS11] Refatorar Testes de Model e Controller|:x:|
-|[TS10] Refatorar Arquivo de Rotas (Js)|:white_check_mark:|
+|[US38] Tutorial||
+|[US37] Autocomplete no Formulário de Rotas||
+|[US35] Logo do Sistema||
+|[US28] Disponibilizar dados MatriculaWeb||
+|[US40] Traduzir instruções das rotas||
+|[US39] Visualizar Informações de Salas||
+|[TS11] Refatorar Testes de Model e Controller||
+|[TS10] Refatorar Arquivo de Rotas (Js)||
+
+
+
 
 ### 3. Burndown Chart
 
-![Imgur](http://imgur.com/RaFoI9o.png)
+
 
 ### 4. Velocity
-
-![Imgur](http://imgur.com/CFemjvX.png)
 
 
 
 ### 5. Retrospectiva da Sprint
 
-| Pontos Positivos            | Pontos Negativos                | Pontos de Melhoria                                               |
-|--------------------|-----------------------|--------------------------------------|
+| Pontos Positivos                        | Pontos Negativos         | Pontos de Melhoria                          |
+|-----------------------------------------|--------------------------|---------------------------------------------|
+| Sistema mais completo                   | Membros ausentes         | Manter o bom nível produtividade            |
+| Histórias com bom resultado             | Pequenos bugs no sistema | Buscar mais os choachs                      |
+| Pareamento                              | Pontuação das tasks      | Otimizar ainda mais as reuniões             |
+| Os padrões de projetos foram aplicados  | Tempo mais apertado      | Cadastrar dados reais                       |
+| Projeto alcançando o resultado esperado |                          | Utilizar o sistema para encontrar mais bugs |
+| Reuniões mais rápidas                   |                          | Iniciar o refatoramento                     |
+| Objetivos mais claros                   |                          |                                             |
 
 ### 6. Métricas
 
