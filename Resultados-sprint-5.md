@@ -62,7 +62,13 @@ equipe anda amadurecendo no decorrer do projeto.
 
 ### 6. Métricas
 
+![Imgur](http://i.imgur.com/2UBTWbO.png)
 
+![Imgur](http://i.imgur.com/8LKHR9v.png)
+
+![Imgur](http://i.imgur.com/Ns5LeDC.png)
+
+![Imgur](http://i.imgur.com/XkdDFcL.png)
 
 ### 7. Quadro de Conhecimento
 
