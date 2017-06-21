@@ -21,7 +21,7 @@ Ainda conforme o [Termo de Abertura](https://github.com/fga-gpp-mds/2017.1-OndeE
 
 #### Valor Agregado (EV)
 
-O valor agregado é a grandeza que reflete a produtividade da equipe naquela _sprint_. Diferentemente do custo real e do valor planejado, o valor agregado difere a cada _sprint_ de acordo com a porcentagem concluída na _sprint_ (PPC). O cálculo dessa porcentagem é resultado da multiplicação entre os pontos planejados (PP) e os pontos concluídos (PC) mais os pontos adicionados (PA) se houver.
+O valor agregado é a grandeza que reflete a produtividade da equipe naquela _sprint_. Diferentemente do custo real e do valor planejado, o valor agregado difere a cada _sprint_ de acordo com a porcentagem concluída na _sprint_ (PPC). O cálculo dessa porcentagem é resultado da divisão entre os pontos concluídos (PC) mais os pontos adicionados (PA), se houver, e os pontos planejados (PP). 
 
 #### Índices
 
