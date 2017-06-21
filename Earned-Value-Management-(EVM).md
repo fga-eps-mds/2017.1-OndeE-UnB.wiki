@@ -25,8 +25,8 @@ O valor agregado é a grandeza que reflete a produtividade da equipe naquela _sp
 
 #### Índices
 
-A Variação do Custo (CV) e a Variação do Prazo (SV) tiverem valores iguais em todas as _sprints_ porque se baseam no custo real e valor planejado, respectivamente.
+A Variação do Custo (CV) e a Variação do Prazo (SV) tiverem valores iguais em uma _sprint_ porque se baseam no custo real e valor planejado, respectivamente.
 
-Da mesma forma, o Índice de Desempenho de Custo (CPI) e o Índice de Desempenho de Prazo (SPI) tiveram resultados iguais para todas as _sprints_.
+Da mesma forma, o Índice de Desempenho de Custo (CPI) e o Índice de Desempenho de Prazo (SPI) tiveram resultados iguais para uma _sprint_.
 
 
