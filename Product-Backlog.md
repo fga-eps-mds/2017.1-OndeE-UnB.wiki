@@ -24,8 +24,8 @@
 | [__[US27]__ Checkbox para Filtrar Locais](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/51)                   |        |
 | [__[US30]__ Melhorar Responsividade e Sidebar](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/60)              |        |
 | [__[US31]__ Cadastrar Plantas de Edifícios](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/66)                 |        |
-| [__[US33]__,Adição da,Navbar](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/68)                               |        |
-| [__[US34]__ Compartilhar,posição](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/69)                           |        |
+| [__[US33]__ Adição da Navbar](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/68)                               |        |
+| [__[US34]__ Compartilhar posição](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/69)                           |        |
 | [__[US35]__ Logo do Sistema](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/70)                                |        |
 | [__[US37]__ Autocomplete no Formulário de Rotas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/72)            |        |
 | [__[US38]__ Tutorial ](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/86)                                      |        |
