@@ -12,7 +12,7 @@ As questões estabelecidas foram:
 <p align="justify">Já as mudanças implementadas nas Sprints foram:
 
 * Sprint 3: Sprint de duas semanas
-* Sprint 4: Reunião Time-box, Sprint de uma semana, 
+* Sprint 4: Reunião Time-box, Sprint de uma semana
 * Sprint 5: TDD, tasks
 * Sprint 6: Voltar para alterações estabelecidas na Sprint 4
 * Sprint 7: Mudanças foram mantidas
