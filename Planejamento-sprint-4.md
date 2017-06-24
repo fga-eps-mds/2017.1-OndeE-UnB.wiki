@@ -10,6 +10,8 @@
 ***
 ## 1. Resumo
 
+Nessa Sprint, introduzimos a utilização de questionários como método de investigação. Utilizando um conjunto pequeno de questões configuradas no google forms, com o objetivo de realizar uma sondagem e propiciar uma visão geral da experiência da equipe na Sprint.
+
 * **Data do Início da Sprint:** 27/05/2017
 * **Data do Fim da Sprint:** 03/06/2017
 * **Pontuação:**
