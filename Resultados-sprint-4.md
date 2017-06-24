@@ -72,10 +72,10 @@ Em relação a quantidade de linhas e complexidade, ainda temos o mesmo problema
 
 [![Captura de tela de 2017-05-18 13-23-16.png](https://s24.postimg.org/d625j7q5h/Captura_de_tela_de_2017-05-18_13-23-16.png)](https://postimg.org/image/exv4e49i9/)
 
-### 7. Resultado do Questionário
+### 8. Resultado do Questionário
 
 [![Screen Shot 2017-06-06 at 3.47.49 PM.png](https://s11.postimg.org/qo3wmyrcz/Screen_Shot_2017-06-06_at_3.47.49_PM.png)](https://postimg.org/image/ht32cg2kf/)
 
-### 8. Decisões e Comentários
+### 9. Decisões e Comentários
 
 Pode-se perceber uma alta produtividade da equipe nessa sprint, principalmente pelo adição do TimeBox onde as reuniões foram controladas por tempo e mais objetivas. Uma outra ferramenta utilizada foi a cobrança de chamada, o que resultou numa presença maior dos integrantes nas reuniões e os melhor localizou no andamento do projeto.
