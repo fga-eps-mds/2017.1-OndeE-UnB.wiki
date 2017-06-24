@@ -19,6 +19,25 @@ Ao clicar na barra de busca, é possível que o usuário veja tanto edifícios q
 
 [![Captura de tela de 2017-06-24 16-40-27.png](https://s30.postimg.org/5nrnd06pd/Captura_de_tela_de_2017-06-24_16-40-27.png)](https://postimg.org/image/gncuolx4d/)
 
+#### Encontrar pontos
+
+Ao clicar no segundo botão superior direito, você pode escolher o modo de visualização do mapa, habilitar/desabilitar edifícios, bicicletários, banheiros, lanchonete, ponto de acesso, ponto de ônibus e ponto de informação.
+
+[![Captura de tela de 2017-06-24 16-49-10.png](https://s13.postimg.org/wxep05zhj/Captura_de_tela_de_2017-06-24_16-49-10.png)](https://postimg.org/image/hbxdg7nj7/)
+
+#### Traçar Rotas
+
+Ao clicar no terceiro botão superior esquerdo, você pode traçar rotas entre prédios e salas, e escolher no modo a pé, de bicicleta e carro. Aparecerá então o modo de viagem selecionado, a distância, o tempo para percorrer e também uma instrução passo-a-passo.
+
+[![Captura de tela de 2017-06-24 16-52-36.png](https://s29.postimg.org/6gys6rfmv/Captura_de_tela_de_2017-06-24_16-52-36.png)](https://postimg.org/image/j8cyd9per/)
+
+#### Tutorial
+
+Ao clicar no quarto botão superior esquerdo, e também na primeira visita de cada usuário, aparecerá ao usuário um pequeno tutorial com as principais funcionalidades disponíveis a ele.
+
+[![Captura de tela de 2017-06-24 16-55-37.png](https://s2.postimg.org/lpk0ply2h/Captura_de_tela_de_2017-06-24_16-55-37.png)](https://postimg.org/image/emc59zsmt/)
+
+
 ### Administrador
 
 ## Bugs identificados
