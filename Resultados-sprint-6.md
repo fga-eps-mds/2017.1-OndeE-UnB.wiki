@@ -42,6 +42,9 @@ Nessa <i>sprint</i> foram entregues as últimas funcionalidades do sistema. A eq
 
 ![Imgur](http://i.imgur.com/2TP7kVY.png)
 
+#### Resumo das Métricas
+
+Essa foi a coleta final de métricas do sistema por ser a última . Todos os resultados obtidos foram satisfatórios. Apenas o arquivo de rotas (routes.js) está com a complexidade alta e com uma quantidade de linhas elevada, porém a equipe decidiu manter esse resultado por motivos que já foram explicados nas sprints anteriores.
 
 ### 7. Quadro de Conhecimento
 [![Captura de tela de 2017-06-24 12-23-08.png](https://s17.postimg.org/tijs4mdwf/Captura_de_tela_de_2017-06-24_12-23-08.png)](https://postimg.org/image/4citxscm3/)
