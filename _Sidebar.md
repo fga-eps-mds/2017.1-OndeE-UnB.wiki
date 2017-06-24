@@ -11,6 +11,7 @@
 * [_Release Notes_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Notas-da-Release)
 * [_Postmortem_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Postmortem-R2)
 * [_Resultados Gerais de Métricas_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Resultados-Gerais-de-Métricas)
+* [_Relatório de Fechamento do Projeto_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Relatorio-Fechamento-Projeto)
 
 
 ## Sprints
