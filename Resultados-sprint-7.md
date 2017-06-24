@@ -27,9 +27,10 @@
 
 | Pontos Positivos                     | Pontos Negativos                |
 |--------------------------------------|---------------------------------|
-| Comunicação muito boaUnião da equipe | Ausência de membros nos rituais |
+| Comunicação muito boa | Ausência de membros nos rituais |
 | Algumas histórias de última hora     |                                 |
 | Pareamento                           |                                 |
+| União da equipe                      |                                 |
 
 Nessa Sprint optou-se por não utilizar a coluna de Ações, pois elas servem para nos guiar para outra sprint e como essa é a última sprint do projeto, foi realizado uma retrospectiva geral do projeto. Ela está encontrada no [Post Mortem](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/Postmortem-R2).
 
