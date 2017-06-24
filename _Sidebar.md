@@ -8,11 +8,6 @@
 * [_EVM_](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/Earned-Value-Management-(EVM))
 * [_Product Backlog_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Product-Backlog)
 * [_Metodologia Aplicada_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Metodologia-Aplicada)
-* [_Release Notes_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Notas-da-Release)
-* [_Postmortem_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Postmortem-R2)
-* [_Resultados Gerais de Métricas_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Resultados-Gerais-de-Métricas)
-* [_Relatório de Fechamento do Projeto_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Relatorio-Fechamento-Projeto)
-
 
 ## Sprints
 
@@ -55,6 +50,12 @@
 
 * [Planejamento](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Planejamento-sprint-7)
 * [Resultados](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Resultados-sprint-7)
+
+## Encerramento da Release
+* [_Release Notes_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Notas-da-Release)
+* [_Postmortem_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Postmortem-R2)
+* [_Resultados Gerais de Métricas_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Resultados-Gerais-de-Métricas)
+* [_Relatório de Fechamento do Projeto_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Relatorio-Fechamento-Projeto)
 
 ***
 ## Release 1
