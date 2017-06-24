@@ -41,6 +41,9 @@ O objetivo dessa _sprint_ é finalizar o projeto. Pequenas alterações de layou
 * [__[US48]__ Cadastrar Salas PJC](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/112)
 * [__[US47]__ Cadastrar Salas ICC Sul](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/111)
 
+### Dívidas Técnicas
+
+* [__[TS11]__ Refatorar Testes de Model e Controller](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/89)
 
 ## 5. Pareamento
 
