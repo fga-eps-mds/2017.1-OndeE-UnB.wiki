@@ -29,4 +29,6 @@
 
 ### 7. Resultado do Questionário
 
+[![Captura de tela de 2017-06-24 12-42-25.png](https://s10.postimg.org/t3jmcyf5l/Captura_de_tela_de_2017-06-24_12-42-25.png)](https://postimg.org/image/k8is2fqd1/)
+
 ### 8. Decisões e Comentários
