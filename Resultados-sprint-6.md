@@ -55,3 +55,6 @@
 [![Captura de tela de 2017-06-24 12-41-51.png](https://s7.postimg.org/qlplm0857/Captura_de_tela_de_2017-06-24_12-41-51.png)](https://postimg.org/image/ui2xhzt4n/)
 
 ### 9. Decisões e Comentários
+### 8. Decisões e Comentários
+
+<p align ="justify"> Para essa sprint observa-se que o projeto está ficando cada vez mais fiel ao planejamento do grupo. Problemas ocorrem devido à ausência de alguns membros durante a sprint e um erro de última hora que foi preciso ser solucionado. O pareamento foi novamente destaque entre as boas decisões do planejamento da sprint. Historias importantes para a funcionalidade da aplicação foram concluídas. Focar em cadastrar mais edifícios para a inclusão salas, o que foi uma boa estratégia como foi citado assim bugs foram solucionados. 
