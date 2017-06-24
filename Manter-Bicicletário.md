@@ -52,7 +52,7 @@
 | 4  | Clicar em "Pontos".  | Exibição da listagem de pontos. |
 | 5  | Clicar no ícone de edição. | Exibição do formulário de cadastro. |
 | 6  | Editar os campos desejados.  | - |
-| 7  | Clicar em "Salvar".  | Os dados do bicicletário é editado no sistema. A página de listagem de pontos é exibida. |
+| 7  | Clicar em "Salvar".  | Os dados do bicicletário são editado no sistema. A página de listagem de pontos é exibida. |
 
 ### TC04 - Editar bicicletário com dados inválidos ou em branco
 1. Descrição: O caso de teste verifica se os dados alterados estão preenchidos de forma incorreta ou em branco.
