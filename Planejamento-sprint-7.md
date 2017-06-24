@@ -8,7 +8,7 @@
 ***
 ## 1. Resumo
 
-Tendo conhecimento que essa é a _sprint_ final, não foram tomadas novas decisões. 
+<p align ="justify"> Tendo conhecimento que essa é a _sprint_ final, não foram tomadas novas decisões. 
 
 * **Data do Início da Sprint:** 19/06/2017
 * **Data do Fim da Sprint:** 24/06/2017
@@ -20,7 +20,7 @@ Tendo conhecimento que essa é a _sprint_ final, não foram tomadas novas decis�
 
 ## 2. Objetivo
 
-O objetivo dessa _sprint_ é finalizar o projeto. Pequenas alterações de layout e adições em funcionalidades já prontas. Nenhuma nova funcionalidade será desenvolvida. Ainda, a equipe ficou responsável por cadastrar dados reais no mapa para tornar o sistema disponível para o usuário final.
+<p align ="justify"> O objetivo dessa _sprint_ é finalizar o projeto. Pequenas alterações de layout e adições em funcionalidades já prontas. Nenhuma nova funcionalidade será desenvolvida. Ainda, a equipe ficou responsável por cadastrar dados reais no mapa para tornar o sistema disponível para o usuário final.
 
 ## 3. Papéis
 
