@@ -1,5 +1,7 @@
 # [Onde É UnB](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki)
 
+![logo](http://i.imgur.com/1JoexLG.png)
+
 ***
 ## Release 2
 
@@ -55,7 +57,6 @@
 * [Termo de Abertura](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Termo-de-Abertura)
 * [Plano de Treinamento](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Plano-de-Treinamento)
 * [Cronograma](https://github.com/fga-gpp-mds/2017.1-LocalizacaoDarcy/wiki/Cronograma)
-
 * [Plano de Gerenciamento de Projeto](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Plano-de-Gerenciamento-de-Projeto)
 * [Plano de Gerenciamento do Cronograma](https://github.com/fga-gpp-mds/2017.1-LocalizacaoDarcy/wiki/Plano-de-gerenciamento-do-cronograma)
 * [Plano de Gerenciamento do Escopo](https://github.com/fga-gpp-mds/2017.1-LocalizacaoDarcy/wiki/Plano-de-gerenciamento-do-escopo)
