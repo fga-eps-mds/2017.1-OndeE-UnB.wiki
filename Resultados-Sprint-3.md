@@ -64,6 +64,11 @@ Algumas estórias não foram entregues por motivo de saúde dos membros envolvid
 
 ![Imgur](http://i.imgur.com/TGiQw4f.png)
 
+#### Resumo das Métricas
+Em relação à quantidade de linhas, apenas o arquivo de rotas (routes.js) apresentou problemas e a equipe decidiu por não realizar nenhuma ação, afinal esse é um arquivo que representa uma funcionalidade isolada e, por questão de prioridade, seria melhor desenvolver novas funcionalidades.
+
+Em relação à complexidade, apenas o arquivo de rotas (routes.js) apresentou problemas e a equipe ainda decidiu por não realizar nenhuma ação.
+
 ### 7. Quadro de Conhecimento
 [![Captura de tela de 2017-06-04 22-55-01.png](https://s9.postimg.org/y6lwjix1b/Captura_de_tela_de_2017-06-04_22-55-01.png)](https://postimg.org/image/5tqet2baz/)
 ###### Legenda
