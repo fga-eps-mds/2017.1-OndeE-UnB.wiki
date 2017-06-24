@@ -2,9 +2,12 @@
 
 Após ser realizado uma sprint de 2 semanas, decidiu-se voltar a realizar sprints semanais, isso porque a produtividade da equipe se demonstrou mais produtiva com sprints de uma semana.
 Acreditamos que a principal desvantagem de realizar uma sprint de uma semana seja o percentual do tempo gasto em reuniões (com relação ao tempo total dedicado a disciplina). Dessa forma, tentamos minimizar este impacto, controlando melhor a duração das reuniões.
+
 Outra medida tomada durante essa sprint, foi a realização de chamadas durante as reuniões, visto que um número significativo de integrantes estava faltando as reuniões. Apesar de a sprint ser mais curta, o grupo se integrou bem e se sentiu bem durante o desenvolvimento da sprint.
+
 Outro aspecto interessante a ser citado, é que a equipe se sentiu mais motivada e interessada do que na sprint anterior. Isso ocorreu por uma série de motivos, alguns deles são: menos provas e trabalhos a serem entregues na semana e o sistema sendo produzido está muito mais próximo do que esperamos entregar para a release 2.
 Mais um ponto positivo a ser evidenciado foi a aplicação dos questionários, que foram bem recebidos pela equipe e cumpriram com o papel de fornecer uma visão interpessoal da equipe analisando as experiências de cada um de uma forma geral. Com esse feedback positivo, foi decidido continuar com a utilização dos questionários nas sprints seguintes.
+
 Um aspecto negativo dessa sprint foi a ausência do cliente. Tentamos fazer contato com o Cliente, foram enviados diversos e-mails, mas ele não nos respondeu. Na próxima semana, tentaremos encontrá-lo presencialmente.
 Percebe-se, portanto, que apesar da ausência do cliente a sprint foi boa e a equipe se sente mais satisfeita.
 
