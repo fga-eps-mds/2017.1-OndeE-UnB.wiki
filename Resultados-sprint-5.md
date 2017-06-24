@@ -72,6 +72,12 @@ equipe anda amadurecendo no decorrer do projeto.
 
 ![Imgur](http://i.imgur.com/XkdDFcL.png)
 
+#### Resumo das Métricas 
+Com a refatoração do arquivo de rotas realizada, podemos ver que a complexidade e o número de linhas caiu. Mesmo com a ferramenta ainda acusando uma alta complexidade. Visto que o arquivo não será evoluido, está devidamente testado e é uma funcionalidade isolada, a equipe considerou o resultado satisfatório.
+
+Além disso, todos os outros resultados apontados pela coleta da sprint foram considerados satisfatórios. 
+
+
 ### 7. Quadro de Conhecimento
 [![Captura de tela de 2017-06-24 12-21-16.png](https://s18.postimg.org/v1fqa0a61/Captura_de_tela_de_2017-06-24_12-21-16.png)](https://postimg.org/image/8cqjafss5/)
 
