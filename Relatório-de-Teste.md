@@ -80,7 +80,7 @@
 
 | Caso de Teste  | Entrada  | Resultado esperado  | Resultado obtido  | Status  |
 |:-:|---|---|---|---|
-| TC10_01  | E-mail Válido  | O administrador é logado.  | O admininstrador é logado.   | Êxito  |
-| TC10_02  | E-mail Inválido  | O sistema irá mostrar que os dados de acesso são incorretos.  | Uma mensagem de erro de dados incorretos.  | Êxito  |
-| TC10_01  | Senha Válida  |  O admininstrador é logado.  | O admininstrador é logado.   |  Êxito |
-| TC10_02  | Senha Inválida  | O sistema irá mostrar que os dados de acesso são incorretos.  | Uma mensagem de erro de dados incorretos.  | Êxito  |
+| TC10_01  | E-mail Válido (Ex: alguem@admin.com) | O administrador é logado.  | O admininstrador é logado.   | Êxito  |
+| TC10_02  | E-mail Inválido (Ex: alguem.com) | O sistema irá mostrar que os dados de acesso são incorretos.  | Uma mensagem de erro de dados incorretos.  | Êxito  |
+| TC10_01  | Senha Válida (Ex: minhasenhasecreta) |  O admininstrador é logado.  | O admininstrador é logado.   |  Êxito |
+| TC10_02  | Senha Inválida (Ex: Senha vazia ou que ultrapassa o máximo de caracteres ou não tem o mínimo de caracteres) | O sistema irá mostrar que os dados de acesso são incorretos.  | Uma mensagem de erro de dados incorretos.  | Êxito  |
