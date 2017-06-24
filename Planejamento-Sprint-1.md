@@ -27,7 +27,7 @@
 * **Product Owner:** Rafael Rabetti
 * **Tracker:** Eduardo Brasil
 
-<p align ="justify">_Observação_: Nessa Sprint 1, em especial, optou-se por manter o Product Owner da Sprint 0. Foi tomada essa decisão para que fosse finalizada a atualização do Product Backlog.
+<p align ="justify"> _Observação_: Nessa Sprint 1, em especial, optou-se por manter o Product Owner da Sprint 0. Foi tomada essa decisão para que fosse finalizada a atualização do Product Backlog.
 
 ## 4. Sprint Backlog
 
