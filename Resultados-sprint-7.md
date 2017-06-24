@@ -4,7 +4,7 @@
 ### 2. Resumo da Sprint
 
 ### 3. Burndown Chart
-
+[![Captura de tela de 2017-06-24 12-27-32.png](https://s17.postimg.org/516doefu7/Captura_de_tela_de_2017-06-24_12-27-32.png)](https://postimg.org/image/d6ofmk42z/)
 
 
 ### 4. Velocity
