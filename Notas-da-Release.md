@@ -1,7 +1,6 @@
 ## Release 02
 ### Sprint 01
-# '[ ]'
-# '[x]'
+[checkbox:unchecked]
 ### Sprint 02
 ### Sprint 03
 ### Sprint 04
