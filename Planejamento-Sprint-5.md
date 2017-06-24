@@ -53,10 +53,6 @@ Foi decidido que para essa _sprint_ teríamos uma metodologia de **TDD** no dese
 * [__[TS11]__ Refatorar Testes de Model e Controller](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/89)
 * [__[TS10]__ Refatorar Arquivo de Rotas (Js) ](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/87)
 
-#### **Dívidas Técnicas**
-
--
-
 ## 5. Pareamento
 
 ![Imgur](http://i.imgur.com/SVgVTvj.png)
