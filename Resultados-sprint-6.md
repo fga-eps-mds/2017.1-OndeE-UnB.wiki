@@ -7,7 +7,6 @@ Nessa <i>sprint</i> foram entregues as últimas funcionalidades do sistema. A eq
 |Histórias   | Status  |
 |---|---|
 |[__[US44]__ Nome prédios e salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/108)|:white_check_mark:|
-|[__[US45]__ Form para reportar bug](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/109)|:white_check_mark:|
 |[__[US43]__ Proteção de Erro (Confirmação)](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/105)|:white_check_mark:|
 |[__[US42]__ Notificação](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/104)|:white_check_mark:|
 |[__[US41]__ Identificar Edifício por Imagem (Clique)](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/103)|:white_check_mark:|
