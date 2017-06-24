@@ -6,9 +6,6 @@
 
 ## Bugs identificados
 
-### Visitante
-
-### Administrador
 
 ## Pontos a melhorar
 
