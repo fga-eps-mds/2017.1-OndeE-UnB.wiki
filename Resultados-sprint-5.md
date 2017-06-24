@@ -1,6 +1,6 @@
 ### 1. Relato da Sprint
 
-<p align ="justify">De posse de todos os dados colhidos sobre a sprint 5 e as
+De posse de todos os dados colhidos sobre a sprint 5 e as
 decisões tomadas para a própria pôde-se observar vários pontos. Dentre tais pontos
 percebeu-se que a equipe conseguiu entregar a maioria da pontuação planejada
 mesmo com o número de pontos no backlog da sprint maior que que o indicado
@@ -11,15 +11,18 @@ melhor tal tarefa. Observou-se também que a prática do TDD não foi produtiva
 para a equipe. Isso alcança o que era esperado, em teoria, já que o TDD é visto
 como uma boa prática para equipes maduras na metodologia XP o que não é o
 caso desta.
-<p align ="justify">Os objetivos citados no planejamento da sprint 5 foram alcançados
+
+Os objetivos citados no planejamento da sprint 5 foram alcançados
 da melhor forma exceto a história de refatoramento dos testes de model e controller. Sendo,
 assim, mais um indicativo de que a equipe está fraca na codificação de testes em geral surgindo,
 então, mais uma solução a ser encontrada para as próximas sprints.
-<p align ="justify">Já, sobre o sistema em si, pôde-se ver que o próprio está mais próximo
+
+Já, sobre o sistema em si, pôde-se ver que o próprio está mais próximo
 do planejado para a release 2. As falhas de usabilidade encontradas ou citadas como
 feedbacks de pessoas fora da equipe foram devidamente corrigidas e uma reunião com o cliente
 foi marcada para validação das próprias.
-<p align ="justify">Para concluir destaca-se, então, que o projeto está chegando ao fim
+
+Para concluir destaca-se, então, que o projeto está chegando ao fim
 e que, comparando os resultados atuais com os das sprints passadas, é possivel ver que a
 equipe anda amadurecendo no decorrer do projeto.
 
@@ -73,6 +76,7 @@ equipe anda amadurecendo no decorrer do projeto.
 ![Imgur](http://i.imgur.com/XkdDFcL.png)
 
 #### Resumo das Métricas 
+
 Com a refatoração do arquivo de rotas realizada, podemos ver que a complexidade e o número de linhas caiu. Mesmo com a ferramenta ainda acusando uma alta complexidade. Visto que o arquivo não será evoluido, está devidamente testado e é uma funcionalidade isolada, a equipe considerou o resultado satisfatório.
 
 Além disso, todos os outros resultados apontados pela coleta da sprint foram considerados satisfatórios. 
@@ -91,7 +95,7 @@ Além disso, todos os outros resultados apontados pela coleta da sprint foram co
 
 ### 9. Decisões e Comentários
 
-<p align ="justify">Os pareamentos destacam-se como boas decisões, como foi em todo o projeto até agora.
+Os pareamentos destacam-se como boas decisões, como foi em todo o projeto até agora.
 Deve-se, também, focar um pouco mais na refatoração do código para diminuir a complexidade de alguns outros trechos do código e não só o do arquivo de rotas. Deve-se, também, encontrar uma maneira de solucionarmos todos os testes necessários para a entrega do projeto. O projeto está alcançando o resultado esperado.
 O backlog do projeto diminuiu em números de histórias e agora o time passou a focar em refatorar, testar,
 aprimorar e debugar o sistema.
