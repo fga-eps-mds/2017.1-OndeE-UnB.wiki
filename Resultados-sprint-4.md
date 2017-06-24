@@ -78,4 +78,4 @@
 
 ### 9. Decisões e Comentários
 
-<p align ="justify"> Pode-se perceber uma alta produtividade da equipe nessa sprint, principalmente pelo adição do TimeBox onde as reuniões foram controladas por tempo e mais objetivas. Uma outra ferramenta utilizada foi a cobrança de chamada, o que resultou numa presença maior dos integrantes nas reuniões e melhor localizaram-os no andamento do projeto.
+<p align ="justify"> Pode-se perceber uma alta produtividade da equipe nessa sprint, principalmente pelo adição do TimeBox onde as reuniões foram controladas por tempo e mais objetivas. Uma outra ferramenta utilizada foi a cobrança de chamada, o que resultou numa presença maior dos integrantes nas reuniões e melhor localizaram-nos no andamento do projeto.
