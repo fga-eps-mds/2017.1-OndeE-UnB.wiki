@@ -14,10 +14,6 @@ Nessa _sprint_ foram entregues as últimas funcionalidades do sistema. A equipe 
 |[__[US43]__ Estilização do mapa](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/107)|:white_check_mark:|
 |[__[US01]__ Inserir Edifícios Reais](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/34)|:white_check_mark:|
 
-### Histórias Não Concluídas
-* [TS11] Refatorar Testes de Model e Controller
-    * Os testes de model foram feitos, porém, um dos integrantes estava com problemas de saúde e o teste de controller não foi entregue.
-
 ### 3. Burndown Chart
 
 ![Imgur](http://i.imgur.com/p2jkKY8.png)
