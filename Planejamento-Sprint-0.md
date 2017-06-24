@@ -19,7 +19,7 @@
 
 ## 2. Objetivo
 
-O objetivo dessa Sprint é melhorar a documentação do projeto, pagar dívidas técnicas e melhorar código.
+O objetivo dessa Sprint é melhorar a documentação do projeto e melhorar código.
 
 ## 3. Papéis
 
