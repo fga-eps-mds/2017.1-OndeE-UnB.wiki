@@ -10,15 +10,15 @@ Algumas estórias não foram entregues por motivo de saúde dos membros envolvid
 
 | Histórias |  Status |
 | ------- |  :----: |
-|US05 - Marcar Trajeto de Acordo com Localização Atual|:white_check_mark:|
-|US06 - Visualizar Informações do Trajeto |:white_check_mark:|
-|US07 - Cadastrar Salas|:x:|
-|US08 - Visualizar Salas|:x:|
-|US09 - Editar Salas|:x:|
-|US10 - Excluir Salas|:x:|
-|US11 - Pesquisar Salas|:white_check_mark:|
-|US12 - Cadastrar Departamentos|:white_check_mark:|
-|US13 - Visualizar Departamentos|:white_check_mark:|
+|[__[US05]__ Marcar Trajeto de Acordo com Localização Atual](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/28)|:white_check_mark:|
+|[__[US06]__ Visualizar Informações do Trajeto](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/29) |:white_check_mark:|
+|[__[US07]__ Cadastrar Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/26) |:x:|
+|[__[US08]__ Visualizar Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/30)|:x:|
+|[__[US09]__ Editar Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/31)|:x:|
+|[__[US10]__ Excluir Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/32)|:x:|
+|[__[US11]__ Pesquisar Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/33)|:white_check_mark:|
+|[__[US12]__ Cadastrar Departamentos](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/36)|:white_check_mark:|
+|[__[US13]__ Visualizar Departamentos](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/37)|:white_check_mark:|
 |US14 - Excluir Departamentos|:white_check_mark:|
 |US15 - Editar Departamentos|:white_check_mark:|
 |US16 - Pesquisar Departamentos|:white_check_mark:|
