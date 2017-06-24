@@ -8,6 +8,8 @@ Outra medida tomada durante essa sprint, foi a realização de chamadas durante 
 
 Outro aspecto interessante a ser citado, é que a equipe se sentiu mais motivada e interessada do que na sprint anterior. Isso ocorreu por uma série de motivos, alguns deles são: menos provas e trabalhos a serem entregues na semana e o sistema sendo produzido está muito mais próximo do que esperamos entregar para a release 2.
 
+Mais um ponto positivo a ser evidenciado foi a aplicação dos questionários, que foram bem recebidos pela equipe e cumpriram com o papel de fornecer uma visão interpessoal da equipe analisando as experiências de cada um de uma forma geral. Com esse feedback positivo, foi decidido continuar com a utilização dos questionários nas sprints seguintes.
+
 Um aspecto negativo dessa sprint foi a ausência do cliente. Tentamos fazer contato com o Cliente, foram enviados diversos e-mails, mas ele não nos respondeu. Na próxima semana, tentaremos encontrá-lo presencialmente.
 
 Percebe-se, portanto, que apesar da ausência do cliente a sprint foi boa e a equipe se sente mais satisfeita.
