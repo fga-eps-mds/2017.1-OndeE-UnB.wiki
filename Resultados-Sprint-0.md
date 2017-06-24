@@ -44,6 +44,8 @@
 
 ![Imgur](http://i.imgur.com/pVb7pgD.png)
 
+#### Resumo geral das métricas
+Como não foi implementada nenhuma funcionalidade em termos de código, as métricas aqui coletadas são referentes à release 1. Todo os resultados mostrados estão de acordo com o esperado e por isso nenhuma decisão foi tomada. 
 
 ### 7. Quadro de Conhecimento
 
