@@ -1,12 +1,12 @@
-1. [Issues](#issues)
-* 1.1 [Sprint 0](#sprint-0)
-* 1.1 [Sprint 1](#sprint-1)
-* 1.2 [Sprint 2](#sprint-2)
-* 1.3 [Sprint 3](#sprint-3)
-* 1.4 [Sprint 4](#sprint-4)
-* 1.5 [Sprint 5](#sprint-5)
-* 1.6 [Sprint 6](#sprint-6)
-* 1.7 [Sprint 7](#sprint-7)
+* [Issues](#issues)
+  * [Sprint 0](#sprint-0)
+  * [Sprint 1](#sprint-1)
+  * [Sprint 2](#sprint-2)
+  * [Sprint 3](#sprint-3)
+  * [Sprint 4](#sprint-4)
+  * [Sprint 5](#sprint-5)
+  * [Sprint 6](#sprint-6)
+  * [Sprint 7](#sprint-7)
 
 
 ## Issues 
