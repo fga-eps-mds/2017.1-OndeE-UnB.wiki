@@ -23,15 +23,16 @@
 
 | Caso de Teste  | Entrada  | Resultado esperado  | Resultado obtido  | Status  |
 |:-:|---|---|---|---|
-|  TC01_01 |  Acrônimo Válido Ex: ICC | O edifício é cadastrado no banco de dados  |  Edifício cadastrado | Êxito  |
-| TC01_02  | Acrônimo inválido Ex: Instituto de alguma coisa   | O sistema irá mostrar que o acrônimo inserido é inválido e solicita o dado novamente  |  Uma mensagem de erro de acrônimo inválido | Êxito  |
-|  TC01_01 |  Nome Válido | O edifício é cadastrado no banco de dados  | Edifício cadastrado  | Êxito  |
-| TC01_02  | Nome Inválido  |  O sistema irá mostrar que o nome inserido é inválido e solicita o dado novamente | Uma mensagem de erro de nome inválido  | Êxito  |
-| TC01_01  | Telefone Válido  | O edifício é cadastrado no banco de dados  | Edifício cadastrado  | Êxito  |
-| TC01_02  | Telefone Inválido  | O sistema irá mostrar que o telefone inserido é inválido e solicita o dado novamente  | Uma mensagem de erro de telefone inválido  | Êxito  |
-| TC01_01  | Latitude Válida  | O edifício é cadastrado no banco de dados  | Edifício cadastrado  | Êxito  |
-| TC01_02  | Latitude Inválido  | O sistema irá mostra que o formato da latitude é inválido e solicita o dado novamente  | Uma mensagem de erro de latitude inválida  | Êxito  |
-| TC01_01  | Longitude Válida  | O edifício é cadastrado no banco de dados  | Edifício cadastrado  | Êxito|
+|  TC01_01 |  Acrônimo Válido (Ex: ICC) | O edifício é cadastrado no banco de dados  |  Edifício cadastrado | Êxito  |
+| TC01_02  | Acrônimo inválido (Ex: Instituto de alguma coisa)  | O sistema irá mostrar que o acrônimo inserido é inválido e solicita o dado novamente  |  Uma mensagem de erro de acrônimo inválido | Êxito  |
+|  TC01_01 |  Nome Válido (Ex: Faculdade de Tecnologia) | O edifício é cadastrado no banco de dados  | Edifício cadastrado  | Êxito  |
+| TC01_02  | Nome Inválido (Ex: Nome em branco ou que excede a quantidade de caracteres máxima) |  O sistema irá mostrar que o nome inserido é inválido e solicita o dado novamente | Uma mensagem de erro de nome inválido  | Êxito  |
+| TC01_01  | Telefone Válido (Ex: 82384898) | O edifício é cadastrado no banco de dados  | Edifício cadastrado  | Êxito  |
+| TC01_02  | Telefone Inválido (Ex: Dois Três Quatro) | O sistema irá mostrar que o telefone inserido é inválido e solicita o dado novamente  | Uma mensagem de erro de telefone inválido  | Êxito  |
+| TC01_01  | Latitude Válida (Ex: -15.77042256279543) | O edifício é cadastrado no banco de dados  | Edifício cadastrado  | Êxito  |
+| TC01_02  | Latitude Inválido (Ex: Quinze Zero Dois) | O sistema irá mostra que o formato da latitude é inválido e solicita o dado novamente  | Uma mensagem de erro de latitude inválida  | Êxito  |
+| TC01_01  | Longitude Válida (Ex: -47.86947179585696) | O edifício é cadastrado no banco de dados  | Edifício cadastrado  | Êxito|
+| TC01_02  | Longitude Inválido (Ex: Quinze Zero Dois) | O sistema irá mostra que o formato da longitude é inválido e solicita o dado novamente  | Uma mensagem de erro de longitude inválida  | Êxito  |
 | TC01_01  | GeoData Válida  | O edifício é cadastrado no banco de dados  | Edifício cadastrado  | Êxito  |
 |  TC01_02 | GeoData em branco  | O sistema irá mostra que o formato de GeoData é inválido e solicita o dado novamente  | Uma mensagem de erro de GeoData inválida  | Êxito  |
 
