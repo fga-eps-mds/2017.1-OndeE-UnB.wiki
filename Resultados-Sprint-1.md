@@ -10,11 +10,11 @@ Durante essa sprint, foi adotado que uma milestone é uma sprint e essa mileston
 
 | Histórias |  Status |
 | ------- |  :----: |
-|TS06 - Parser MatriculaWeb|:x:|
-|US03 - Visualizar Informações de Edifício|:x:|
-|US02 - Pesquisar Edifício|:x:|
-|US07 - Cadastrar Salas|:x:|
-|US04 - Marcar Pontos de Trajeto|:x:|
+|[__[TS06]__ Parser MatriculaWeb](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/pull/75)|:x:|
+|[__[US03]__ Visualizar Informações de Edifício](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/24)|:x:|
+|[__[US02]__ Pesquisar Edifício](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/23)|:x:|
+|[__[US07]__ Cadastrar Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/26)|:x:|
+|[__[US04]__ Refatorar Código](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/53)|:x:|
 
 ### 3. Burndown Chart
 
