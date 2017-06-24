@@ -4,7 +4,7 @@
 ***
 ## Release 2
 
-* [_Apresentação R2_]()
+* [_Apresentação R2_](https://docs.google.com/presentation/d/1ETYM00fVhDwrWngR8x7_bRydvIsv42cmWEeIPfhi4FI/edit?usp=sharing)
 * [_EVM_](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/Earned-Value-Management-(EVM))
 * [_Product Backlog_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Product-Backlog)
 * [_Metodologia Aplicada_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Metodologia-Aplicada)
