@@ -16,15 +16,15 @@
 
 ***
 
-## Casos de Uso
+# Índice 
 
-1. UC01 - [Manter Edifícios](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC01---Manter-Edif%C3%ADcios)
-2. UC02 - [Manter Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC03-Manter-Salas)
-3. UC03 - [Manter Bicicletário](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC04-Manter-Biciclet%C3%A1rios)
-4. UC04 - [Manter Pontos de Acesso](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC05-Manter-Pontos-de-Acesso)
-5. UC05 - [Visualizar Informações](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC06-Visualizar-Informa%C3%A7%C3%B5es)
-6. UC06 - [Visualizar Trajeto](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC07----Visualizar-Trajeto)
-7. UC07 - [Pesquisar Locais do Campus](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC08---Procurar-Locais-do-Campus)
-8. UC08 - [Visualizar Mapa do Campus](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC09--Visualizar-Mapa-do-Campus)
-9. UC09 - [Fazer Login](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC10-Fazer-Login)
-10. UC10 - [Manter Administradores](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC11-Manter-Administradores)
+- UC01 - [Manter Edifícios](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC01---Manter-Edif%C3%ADcios)
+- UC02 - [Manter Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC03-Manter-Salas)
+- UC03 - [Manter Bicicletário](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC04-Manter-Biciclet%C3%A1rios)
+- UC04 - [Manter Pontos de Acesso](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC05-Manter-Pontos-de-Acesso)
+- UC05 - [Visualizar Informações](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC06-Visualizar-Informa%C3%A7%C3%B5es)
+- UC06 - [Visualizar Trajeto](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC07----Visualizar-Trajeto)
+- UC07 - [Pesquisar Locais do Campus](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC08---Procurar-Locais-do-Campus)
+- UC08 - [Visualizar Mapa do Campus](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC09--Visualizar-Mapa-do-Campus)
+- UC09 - [Fazer Login](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC10-Fazer-Login)
+- UC10 - [Manter Administradores](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC11-Manter-Administradores)
