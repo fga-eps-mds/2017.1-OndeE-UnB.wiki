@@ -32,6 +32,13 @@ Durante essa sprint, foi adotado que uma milestone é uma sprint e essa mileston
 
 ### 5. Retrospectiva da Sprint
 
+| Pontos Positivos            | Pontos Negativos                | Pontos de Melhoria                                               |
+|--------------------|-----------------------|--------------------------------------|
+| Equipe pró-ativa buscando ajuda        | Falta de participação nas reuniões       | Melhorar a wiki           |
+| Pareamento    | Agenda lotada dos membros   | Atualização dos quadros |
+|  | Teste ainda é dificuldade para alguns membros |   Planejar a sprint melhor            |
+|                | Planejamento da Sprint  |   Membros estudarem a linguagem                 |
+
 ### 6. Métricas
 
 Por não ter sido entregue nenhuma nova funcionalidade, optou-se por não coletar métricas.
