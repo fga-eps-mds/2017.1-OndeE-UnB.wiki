@@ -7,6 +7,11 @@
   * [Sprint 5](#sprint-05)
   * [Sprint 6](#sprint-06)
   * [Sprint 7](#sprint-07)
+* [Releases]()
+  * [v0.4-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/tree/v0.4-alpha)
+  * [v0.3-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/tree/v0.3-alpha)
+  * [v0.2-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/tree/v0.2-alpha)
+  * [v0.1-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/tree/v0.1-alpha)
 * [Processo](#processo)
 * [Código](#código)
 
