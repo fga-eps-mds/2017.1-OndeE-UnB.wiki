@@ -47,7 +47,7 @@ A cobertura de testes foi acompanhada a cada release, na tabela abaixo temos cad
 |[moussaka v0.2-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/releases/tag/v0.2-alpha)|93.92%|
 |[tiropita v0.3-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/releases/tag/v0.3-alpha)|92.33%|
 |[pastitsio v0.4-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/releases/tag/v0.4-alpha)|95.09%|
-|[feijoada v0.1-beta](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/releases/tag/v0.1-beta)|97%|
+|[feijoada v0.1-beta](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/releases/tag/v0.1-beta)|97.24%|
 
 Para determinar a porcentagem de cobertura de testes foi utilizado o coveralls. A cada build é apresentado no Coveralls em resultados. Uma cobertura de testes do código pode ser evidenciada na imagem:
 
