@@ -14,7 +14,6 @@
   * [v0.1-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/releases/tag/v0.1-alpha)
   * [v0.1-beta](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/releases/tag/v0.1-beta)
 
-https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/tree/v0.1-beta
 
 ## Issues 
 ### Sprint 0
