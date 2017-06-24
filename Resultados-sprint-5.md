@@ -92,7 +92,6 @@ Além disso, todos os outros resultados apontados pela coleta da sprint foram co
 ### 9. Decisões e Comentários
 
 <p align ="justify">Os pareamentos destacam-se como boas decisões , como foi em todo o projeto até agora.
-Deve-se, também, focar um pouco mais na refatoração do código para diminuir a complexidade de alguns outros trechos do código e não só o do arquivo de rotas. Deve-se, também, encontrar uma maneira de solucionarmos todos os testes necessários para a entrega do projeto.
-<p align ="justify">O projeto, como dito anteriormente, está alcançando o resultado esperado.
+Deve-se, também, focar um pouco mais na refatoração do código para diminuir a complexidade de alguns outros trechos do código e não só o do arquivo de rotas. Deve-se, também, encontrar uma maneira de solucionarmos todos os testes necessários para a entrega do projeto. O projeto está alcançando o resultado esperado.
 O backlog do projeto diminuiu em números de histórias e agora o time passou a focar em refatorar, testar,
 aprimorar e debugar o sistema.
