@@ -1,6 +1,6 @@
-### UC01 - Manter Edifícios 
+# UC01 - Manter Edifícios 
 
-#### TC01 - Criar Edifício com dados válidos
+### TC01 - Criar Edifício com dados válidos
 1. Descrição: O caso de teste verifica se os dados do registro estão válidos. 
 2. Pré-Condições: Estar autenticado como administrador na aplicação e ter todos os dados preenchidos corretamente.
 3. Pós-Condições: Um novo edifício é cadastrado no banco de dados.
@@ -20,7 +20,7 @@
 | 10  | Inserir imagem da planta do edíficio.  | - |
 | 11  | Clicar em "Salvar".  | O edifício é cadastrado no sistema e aparece a listagem de edíficios. |
 
-#### TC02 - Criar edifício com dados inválidos ou em branco
+### TC02 - Criar edifício com dados inválidos ou em branco
 1. Descrição: O caso de teste verifica se algum dado de registro está preenchido de forma incorreta ou em branco.
 2. Pré-Condições: Estar autenticado como administrador na aplicação e ter algum dado preenchido de forma incorreta ou em branco.
 3. Pós-Condições: O sistema apresenta mensagem de erro e retorna para o cadastro.
@@ -40,7 +40,7 @@
 | 10  | Inserir imagem da planta do edíficio.  | - |
 | 11  | Clicar em "Salvar".  | O edifício não é cadastrado no sistema e uma mensagem informando o erro. |
 
-#### TC03 - Editar Edifício com dados válidos
+### TC03 - Editar Edifício com dados válidos
 1. Descrição: O caso de teste verifica se os dados alterados estão válidos.
 2. Pré-Condições: Estar autenticado como administrador na aplicação e ter todos os dados preenchidos corretamente.
 3. Pós-Condições: As informações deverão ter sido editadas no banco de dados. 
@@ -56,7 +56,7 @@
 | 6  | Editar os campos desejados.  | - |
 | 7  | Clicar em "Salvar".  | O edifício é editado no sistema. A página de listagem de edifícios é exibida. |
 
-#### TC04 - Editar edifício com dados inválidos ou em branco
+### TC04 - Editar edifício com dados inválidos ou em branco
 1. Descrição: O caso de teste verifica se os dados alterados estão preenchidos de forma incorreta ou em branco.
 2. Pré-Condições: Estar autenticado como administrador na aplicação e ter algum dado preenchido de forma incorreta ou em branco.
 3. Pós-Condições: O sistema apresenta mensagem de erro e retorna para o cadastro.
@@ -72,7 +72,7 @@
 | 6  | Editar os campos desejados.  | - |
 | 7  | Clicar em "Salvar".  | O edifício é não editado no sistema e uma mensagem informando o erro. |
 
-#### TC05 - Excluir Edifício
+### TC05 - Excluir Edifício
 1. Descrição: O caso de teste verifica se o edifício foi excluído do mapa.
 2. Pré-Condições: Estar autenticado como administrador na aplicação.
 3. Pós-Condições: O edifício deverá ter sido excluído do mapa.
