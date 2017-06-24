@@ -1,5 +1,5 @@
 ### 1. Relato da Sprint
-
+Essa sprint foi baseada em histórias de melhorias do código como correção de bugs e popular o servidor com informações que o cliente pudesse usar para a entrega.
 
 ### 2. Resumo da Sprint
 
