@@ -100,8 +100,8 @@
 
 ### 4.2 Diagrama de Casos de Uso   
 
-![](http://i.imgur.com/r9Okm8Q.png)  
-[Diagrama de Casos de Uso 2.0](http://i.imgur.com/r9Okm8Q.png)    
+![](http://i.imgur.com/qiHZqDp.jpg)  
+[Diagrama de Casos de Uso 2.0](http://i.imgur.com/qiHZqDp.jpg)    
 
 ### 4.3 Descrição dos Casos de Uso  
 
