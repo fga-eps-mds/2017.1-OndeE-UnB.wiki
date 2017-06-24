@@ -24,7 +24,13 @@ A cobertura de testes foi acompanhada a cada release, na tabela abaixo temos cad
 |Release|Cobertura|
 |:-:|:-:|
 |[kabobs v0.1-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/releases/tag/v0.1-alpha)|90.35%|
-|[moussaka v0.2-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/releases/tag/v0.2-alpha)||
-|[tiropita v0.3-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/releases/tag/v0.3-alpha)||
-|[pastitsio v0.4-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/releases/tag/v0.4-alpha)||
+|[moussaka v0.2-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/releases/tag/v0.2-alpha)|93.92%|
+|[tiropita v0.3-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/releases/tag/v0.3-alpha)|92.33%|
+|[pastitsio v0.4-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/releases/tag/v0.4-alpha)|95.09%|
 |||
+
+## Métricas de código
+
+A equipe entrou em um consenso sobre a coleta de métricas relacionadas ao código. Como todas as principais funcionalidades do código foram implementadas na liguagem Javascript, optou-se por coletar métricas apenas dessa linguagem, visto que o código Ruby implementado não apresentaria nada muito relevante.
+
+Houve uma dificuldade em encontrar uma ferramenta que analisasse o código Javascript e trouxesse resultados interessantes para a equipe. O plato, ferramenta que a equipe utiliza, traz alguns resultados interessantes que foram analisados a cada sprint para ajudar na tomada de decisão para melhoria de código.
