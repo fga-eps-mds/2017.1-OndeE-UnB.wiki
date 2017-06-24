@@ -21,7 +21,7 @@
 ![Imgur](http://i.imgur.com/o6abKsR.png)
 
 ### 4. Velocity
-[![Captura de tela de 2017-06-24 12-27-32.png](https://s17.postimg.org/516doefu7/Captura_de_tela_de_2017-06-24_12-27-32.png)](https://postimg.org/image/d6ofmk42z/)
+![Imgur](http://i.imgur.com/JDCTy8T.png)
 
 ### 5. Retrospectiva da Sprint
 
