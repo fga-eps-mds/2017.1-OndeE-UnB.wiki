@@ -1,6 +1,7 @@
 ## Release 02
 ### Sprint 01
-[checkbox:unchecked]
+- [ ] Test
+- [x] Test2
 ### Sprint 02
 ### Sprint 03
 ### Sprint 04
