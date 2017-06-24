@@ -52,29 +52,29 @@ A aplicação ainda conta com um painel administrativo para manipulação dos da
 
 A página de login pode ser acessada atraves do ícone superior direito da nav bar
 
-[![icon.png](https://image.ibb.co/cyoFJQ/icon.png)
+![icon.png](https://image.ibb.co/cyoFJQ/icon.png)
 
 #### Autenticação
 
 O usuário administrador pode então acessar entrar com seus dados de login
 
-[![adminLogin.png](https://preview.ibb.co/eJS9dQ/adminlogin.png)
+![adminLogin.png](https://preview.ibb.co/eJS9dQ/adminlogin.png)
 
 #### Dashboard
 
 No dashboard de administrador, é possível cadastrar, alterar e deletar edifícios, salas, pontos e plantas
 
-[![adminLogin.png](https://preview.ibb.co/nMZi55/dashboard.png)
+![adminLogin.png](https://preview.ibb.co/nMZi55/dashboard.png)
 
 Um exemplo do formulário de inserção de edifícios pode ser visto a seguir
 
-[![adminLogin.png](https://preview.ibb.co/hNBkJQ/buildings.png)
+![adminLogin.png](https://preview.ibb.co/hNBkJQ/buildings.png)
 
 #### Admin
 
 Ainda é possível gerenciar e cadastrar administradores do sistema
 
-[![adminLogin.png](https://preview.ibb.co/ifqUdQ/admin.png)
+![admin.png](https://preview.ibb.co/ifqUdQ/admin.png)
 
 ## Bugs identificados
 
