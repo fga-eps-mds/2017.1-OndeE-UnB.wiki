@@ -32,7 +32,14 @@ O objetivo dessa _sprint_ é finalizar o projeto. Pequenas alterações de layou
 
 ### Histórias de Usuário
 
-* [__[US44]__ Nome prédios e salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/108)
+* [__[US54]__ Novos tipos de sala](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/131)
+* [__[US53]__ Colocar Logo](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/130)
+* [__[US52]__ Cadastrar Salas ICC Central](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/129)
+* [__[US51]__ Cadastrar Salas ICC Norte](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/128)
+* [__[US50]__ Manter Novos Pontos](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/127)
+* [__[US49]__ Cadastrar Salas PAT](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/113)
+* [__[US48]__ Cadastrar Salas PJC](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/112)
+* [__[US47]__ Cadastrar Salas ICC Sul](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/111)
 
 
 ### Histórias Técnicas
@@ -41,6 +48,8 @@ O objetivo dessa _sprint_ é finalizar o projeto. Pequenas alterações de layou
 
 #### **Dívidas Técnicas**
 
+-
 
 ## 5. Pareamento
 
+![Imgur](http://i.imgur.com/I3R5HrV.png)
