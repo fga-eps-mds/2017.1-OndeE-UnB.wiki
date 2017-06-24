@@ -1,12 +1,48 @@
 ## Release 02
-### Sprint 01
+### Sprint 0
 - [x] [TS01](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/56) - Refatorar Plano de Qualidade e Relatório de Extração das Métricas
 - [x] [TS02](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/55) - Refatorar Plano de Gerência de Configuração de Software
 - [x] [TS03](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/52) - Mapeamento da UnB
 - [x] [TS04](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/53) - Refatorar Código
 - [ ] [TS07](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/54) - Teste Javascript
+
+### Sprint 01
+- [ ] [TS06](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/27) -  Parser MatriculaWeb
+- [ ] [US03](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/24) -  Visualizar Informações de Edifício
+- [ ] [US02](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/23) -  Pesquisar Edifício
+- [ ] [US07](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/26) -  Cadastrar Salas
+- [ ] [US04](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/25) -  Marcar Pontos de Trajeto
+
 ### Sprint 02
+- [x] [TS06](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/27) -  Parser MatriculaWeb
+- [x] [US03](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/24) -  Visualizar Informações de Edifício
+- [x] [US02](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/23) -  Pesquisar Edifício
+- [ ] [US07](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/26) -  Cadastrar Salas
+- [x] [US04](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/25) -  Marcar Pontos de Trajeto
+- [ ] [US12](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/36) -  Cadastrar Departamentos
+- [ ] [US17](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/41) -  Cadastro de Administradores
+
 ### Sprint 03
+- [x] [US05](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/28) -  Marcar Trajeto de Acordo com Localização Atual
+- [x] [US06](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/29) -  Visualizar Informações do Trajeto
+- [ ] [US07](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/26) -  Cadastrar Salas
+- [ ] [US08](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/30) -  Visualizar Salas
+- [ ] [US09](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/31) -  Editar Salas
+- [ ] [US10](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/32) -  Excluir Salas
+- [x] [US11](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/33) -  Pesquisar Salas
+- [x] [US12](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/36) -  Cadastrar Departamentos
+- [x] [US13](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/37) -  Visualizar Departamentos
+- [x] [US14](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/38) -  Excluir Departamentos
+- [x] [US15](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/39) -  Editar Departamentos
+- [x] [US16](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/40) -  Pesquisar Departamentos
+- [x] [US18](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/42) -  Cadastrar Pontos de Acesso
+- [x] [US19](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/43) -  Visualizar Pontos de Acesso
+- [x] [US21](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/45) -  Cadastrar Bicicletário
+- [x] [US22](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/46) -  Visualizar Bicicletários
+- [x] [US23](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/47) -  Editar Bicicletário
+- [x] [US24](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/48) -  Remover Bicicletário
+- [x] [US25](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/49) -  Listar Administrador
+
 ### Sprint 04
 ### Sprint 05
 ### Sprint 06
