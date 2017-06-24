@@ -49,6 +49,10 @@ A cobertura de testes foi acompanhada a cada release, na tabela abaixo temos cad
 |[pastitsio v0.4-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/releases/tag/v0.4-alpha)|95.09%|
 |||
 
+Para determinar a porcentagem de cobertura de testes foi utilizado o coveralls. O Coveralls gera resultados a partir de cada commit e o CircleCI (Ferramenta de Integração Contínua) roda os testes com rspec. 
+
+A cobertura de testes do código pode ser evidenciada na imagem:
+
 [![Captura de tela de 2017-06-24 16-49-30.png](https://s24.postimg.org/79zhndscl/Captura_de_tela_de_2017-06-24_16-49-30.png)](https://postimg.org/image/f2q5fcybl/)
 
 ## Métricas de código
