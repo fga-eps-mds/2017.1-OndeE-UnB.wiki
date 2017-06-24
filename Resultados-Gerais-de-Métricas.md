@@ -5,9 +5,9 @@
 
 As questões estabelecidas foram:
 
-* 1) Como você avalia a sua interação com sua dupla de pareamento durante a ultima sprint?
-* 2) Avalie de 0 a 5 o quão bom você considera a sua integração e comunicação com o restante da equipe durante essa sprint.
-* 3) De forma geral, você se sentiu bem no desenvolvimento das atividades dessa Sprint?
+* Como você avalia a sua interação com sua dupla de pareamento durante a ultima sprint?
+* Avalie de 0 a 5 o quão bom você considera a sua integração e comunicação com o restante da equipe durante essa sprint.
+* De forma geral, você se sentiu bem no desenvolvimento das atividades dessa Sprint?
 
 <p align="justify">Já as mudanças implementadas nas Sprints foram:
 
