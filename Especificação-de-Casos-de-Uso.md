@@ -3,7 +3,7 @@
 | Data       | Versão | Descrição                                                                                                                                                                  | Autor(es)        |
 |------------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|
 | 24/03/2017 | 0.1    | Iniciando a especificação de caso de uso.                                                                                                                                  | Taynara Carvalho |
-| 25/03/2017 | 0.2    | Criação do Manter Administrador e Visualizar Trajeto                                                                                  | Stéfane Souza    |
+| 25/03/2017 | 0.2    | Criação do Manter Administrador, Manter Departamentos e Visualizar Trajeto                                                                                  | Stéfane Souza    |
 | 25/03/2017 | 0.3    | Criação do Manter Salas, Visualizar Informações sobre Edifícios e Manter Centro Acadêmicos                                                                                    | Taynara Carvalho |
 | 27/03/2017 | 0.4    | Criação do Pesquisar Locais do Campus e Visualizar Mapa.                                                                                                                  | Taynara Carvalho |
 | 27/03/2017 | 0.5    | Criação do Manter Edifícios, Manter Pontos de Acesso e Manter Bicicletário.                                                                                                | Stéfane Souza    |
@@ -19,12 +19,13 @@
 # Índice 
 
 - UC01 - [Manter Edifícios](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC01---Manter-Edif%C3%ADcios)
-- UC02 - [Manter Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC03-Manter-Salas)
-- UC03 - [Manter Bicicletário](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC04-Manter-Biciclet%C3%A1rios)
-- UC04 - [Manter Pontos de Acesso](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC05-Manter-Pontos-de-Acesso)
-- UC05 - [Visualizar Informações](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC06-Visualizar-Informa%C3%A7%C3%B5es)
-- UC06 - [Visualizar Trajeto](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC07----Visualizar-Trajeto)
-- UC07 - [Pesquisar Locais do Campus](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC08---Procurar-Locais-do-Campus)
-- UC08 - [Visualizar Mapa do Campus](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC09--Visualizar-Mapa-do-Campus)
-- UC09 - [Fazer Login](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC10-Fazer-Login)
-- UC10 - [Manter Administradores](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC11-Manter-Administradores)
+- UC02 - [Manter Departamentos](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC02-Manter-Departamentos)
+- UC03 - [Manter Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC03-Manter-Salas)
+- UC04 - [Manter Bicicletário](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC04-Manter-Biciclet%C3%A1rios)
+- UC05 - [Manter Pontos de Acesso](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC05-Manter-Pontos-de-Acesso)
+- UC06 - [Visualizar Informações](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC06-Visualizar-Informa%C3%A7%C3%B5es)
+- UC07 - [Visualizar Trajeto](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC07----Visualizar-Trajeto)
+- UC08 - [Pesquisar Locais do Campus](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC08---Procurar-Locais-do-Campus)
+- UC09 - [Visualizar Mapa do Campus](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC09--Visualizar-Mapa-do-Campus)
+- UC10 - [Fazer Login](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC10-Fazer-Login)
+- UC11 - [Manter Administradores](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/UC11-Manter-Administradores)
