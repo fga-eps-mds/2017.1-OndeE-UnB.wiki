@@ -12,6 +12,10 @@
 |[__[TS04]__ Refatorar Código](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/53)|:white_check_mark:|
 |[__[TS07]__ Teste Javascript](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/54)|:x:|
 
+### Histórias Não Concluídas
+* [TS07] Teste Javascript
+   * A equipe ainda não tinha o conhecimento suficiente para escrever testes em javascript dentro do tempo previsto para a sprint.
+
 ### 3. Burndown Chart
 
 ![Imgur](http://i.imgur.com/O8A4TWK.png)
