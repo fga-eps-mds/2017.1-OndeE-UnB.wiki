@@ -9,7 +9,7 @@
 * [_Product Backlog_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Product-Backlog)
 * [_Metodologia Aplicada_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Metodologia-Aplicada)
 * [_Release Notes_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Notas-da-Release)
-* [_Post Mortem_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Postmortem-R2)
+* [_Postmortem_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Postmortem-R2)
 
 
 ## Sprints
