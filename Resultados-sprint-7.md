@@ -43,10 +43,10 @@ Nessa Sprint optou-se por não utilizar a coluna de Ações, pois elas servem pa
 
 [![Captura de tela de 2017-05-18 13-23-16.png](https://s24.postimg.org/d625j7q5h/Captura_de_tela_de_2017-05-18_13-23-16.png)](https://postimg.org/image/exv4e49i9/)
 
-### 7. Resultado do Questionário
+### 8. Resultado do Questionário
 
 [![Captura de tela de 2017-06-24 12-42-25.png](https://s10.postimg.org/t3jmcyf5l/Captura_de_tela_de_2017-06-24_12-42-25.png)](https://postimg.org/image/k8is2fqd1/)
 
-### 8. Decisões e Comentários
+### 9. Decisões e Comentários
 
 Percebe-se que deixar para popular o banco no final foi uma das melhores estratégias, uma vez que ocorreria muito retrabalho com isso. Durante todo o projeto houveram modificações com validações no banco e nas models. Utilizar o final do projeto para isso foi importante pois nos concentramos e inserir informações que marcaram o diferencial do nosso software como os horários das salas.
