@@ -16,6 +16,12 @@ Durante essa sprint, foi adotado que uma milestone é uma sprint e essa mileston
 |[__[US07]__ Cadastrar Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/26)|:x:|
 |[__[US04]__ Refatorar Código](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/53)|:x:|
 
+### Histórias Não Concluídas
+* [TS06] Parser MatriculaWeb
+   * A equipe não terminou de coletar todas as informações necessárias para completar o parse (Informações sobre o local e horário de cada matérias ministradas no campus).
+* [US03, US03, US04, US07] 
+   * Histórias não foram concluídas por falta de testes e também devido a agenda lotada da maioria dos membros do grupo.
+
 ### 3. Burndown Chart
 
 ![Imgur](http://i.imgur.com/K53zUgd.png)
