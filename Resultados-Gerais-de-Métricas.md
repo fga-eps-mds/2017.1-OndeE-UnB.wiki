@@ -21,7 +21,7 @@ As questões estabelecidas foram:
 
 [![Captura de tela de 2017-06-24 16-36-09.png](https://s30.postimg.org/mqb1c7zfl/Captura_de_tela_de_2017-06-24_16-36-09.png)](https://postimg.org/image/mdjn61h5p/)
 
-<p align="justify">No Eixo X estão sendo representadas as Sprints a partir da 3 pois na mesma foi implementado o questionário, no Eixo Y estão representados os valores médios de cada resposta atribuída pelas respostas, de 0 a 5, em que 5 representa uma maior aceitação.
+<p align="justify">No Eixo X estão sendo representadas Sprints a partir da 3, pois na mesma foi implementado o questionário. Já no Eixo Y estão representados os valores médios de cada resposta atribuída pelas respostas, de 0 a 5, em que 5 representa uma maior aceitação.
 
 ## Melhora do Conhecimento
 
