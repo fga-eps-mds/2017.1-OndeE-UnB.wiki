@@ -47,6 +47,11 @@ Após a realização de um treinamento de testes em javascript, mais precisament
 
 ![Imgur](http://i.imgur.com/KkXXkN4.png)
 
+#### Resumo das Métricas
+Houve um acréscimo de linhas considerável durante essa sprint. Em relação à linhas de código, o arquivo de rotas (routes.js) apresentou uma concentração grande de linhas em um único arquivo, porém a equipe decidiu não tomar nenhuma decisão relacionada à esse resultado, por achar mais importante desenvolver novas funcionalidades.
+
+Em relação à complexidade, o arquivo de rotas (routes.js) apresentou uma complexidade elevada e seria necessária uma correção, porém nenhuma decisão foi tomada nessa sprint.
+
 ### 7. Quadro de Conhecimento
 
 [![Captura de tela de 2017-05-30 13-48-23.png](https://s17.postimg.org/6akcn4c8f/Captura_de_tela_de_2017-05-30_13-48-23.png)](https://postimg.org/image/xxx217xez/)
