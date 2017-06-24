@@ -49,6 +49,8 @@ A cobertura de testes foi acompanhada a cada release, na tabela abaixo temos cad
 |[pastitsio v0.4-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/releases/tag/v0.4-alpha)|95.09%|
 |||
 
+[![Captura de tela de 2017-06-24 16-49-30.png](https://s24.postimg.org/79zhndscl/Captura_de_tela_de_2017-06-24_16-49-30.png)](https://postimg.org/image/f2q5fcybl/)
+
 ## Métricas de código
 
 A equipe entrou em um consenso sobre a coleta de métricas relacionadas ao código. Como todas as principais funcionalidades do código foram implementadas na liguagem Javascript, optou-se por coletar métricas apenas dessa linguagem, visto que o código Ruby implementado não apresentaria nada muito relevante.
