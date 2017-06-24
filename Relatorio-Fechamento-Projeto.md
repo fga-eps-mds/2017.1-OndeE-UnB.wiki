@@ -37,6 +37,12 @@ Ao clicar no quarto botão superior esquerdo, e também na primeira visita de ca
 
 [![Captura de tela de 2017-06-24 16-55-37.png](https://s2.postimg.org/lpk0ply2h/Captura_de_tela_de_2017-06-24_16-55-37.png)](https://postimg.org/image/emc59zsmt/)
 
+#### Clique com o botão direito
+
+Ao clicar com o botão direito do mouse, o usuário poderá ter a opção de definir aquele ponto como origem ou destino para traçar rotas e ainda compartilhar sua localização, onde será copiada suas coordenadas para compartilhamento, possibilitando outro usuário encontrar aquele determinado ponto.
+
+[![Captura de tela de 2017-06-24 16-57-47.png](https://s24.postimg.org/s2lvz228l/Captura_de_tela_de_2017-06-24_16-57-47.png)](https://postimg.org/image/qasx45ivl/)
+
 
 ### Administrador
 
