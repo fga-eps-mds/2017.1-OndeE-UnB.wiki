@@ -42,14 +42,6 @@ O objetivo dessa _sprint_ é finalizar o projeto. Pequenas alterações de layou
 * [__[US47]__ Cadastrar Salas ICC Sul](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/111)
 
 
-### Histórias Técnicas
-
--
-
-#### **Dívidas Técnicas**
-
--
-
 ## 5. Pareamento
 
 ![Imgur](http://i.imgur.com/I3R5HrV.png)
