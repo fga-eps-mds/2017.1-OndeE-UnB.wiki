@@ -12,10 +12,9 @@ Foi definido para essa <b>sprint</b> que cada dupla de pareamento seria respons�
 
  Em relação às métricas coletadas, tendo em vista que temos um arquivo no projeto que possuía uma complexidade muito alta, foi criada uma história técnica de refatoração desse arquivo. [TS10 - Refatorar Arquivo de Rotas (Js)](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/87)
 
-Em diversas validações que foram feitas do produto com usuários, uma das reclamações foi que o site era de difícil uso e
- o usuário tinha dificuldade de encontrar algumas funcionalidades. Tendo isso em vista, foi criada uma nova história. [US38 - Tutorial](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/86)
+Em diversas validações que foram feitas do produto com usuários, uma das reclamações foi que o site era de uso difícil e o usuário tinha dificuldade de encontrar algumas funcionalidades. Tendo isso em vista, foi criada uma nova história. [US38 - Tutorial](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/86)
 
-Tendo em vista a necessidade de testes e para mantermos uma boa cobertura de testes, criamos ainda duas outras histórias para refazer testes antigos que por alguma refatoração feita no código, não estão testando o códgio como deveriam. [TS11 - Refatorar Testes de Model e Controller](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/89) | [TS12 - Refatorar Teste de Javascript](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/91)
+Observando a necessidade de testes e para mantermos uma boa cobertura de testes, criamos ainda duas outras histórias para refazer testes antigos que por alguma refatoração feita no código, não estão testando o códgio como deveriam. [TS11 - Refatorar Testes de Model e Controller](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/89) | [TS12 - Refatorar Teste de Javascript](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/91)
 
 * **Data do Início da Sprint:** 27/05/2017
 * **Data do Fim da Sprint:** 03/06/2017
@@ -27,7 +26,7 @@ Tendo em vista a necessidade de testes e para mantermos uma boa cobertura de tes
 
 ## 2. Objetivo
 
-Chegamos em um ponto do projeto que a maioria das histórias críticas e importantes já foram entregues, por isso o foco dessa _sprint_ é melhorar o que já foi feito.
+Chegamos em um ponto do projeto em que a maioria das histórias críticas e importantes já foram entregues, por isso o foco dessa _sprint_ é melhorar o que já foi feito.
 
 Foi decidido que para essa _sprint_ teríamos uma metodologia de **TDD** no desenvolvimento de algumas histórias. Adotamos assim, pois a equipe de gerência viu que seria uma ótima forma de agregar conhecimento para a equipe de desenvolvimento.
 
