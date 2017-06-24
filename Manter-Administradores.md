@@ -70,7 +70,7 @@
 | 6  | Editar os campos desejados.  | - |
 | 7  | Clicar em "Salvar".  | Os dados de administrador não é editado no sistema e uma mensagem informando o erro. |
 
-#### TC05 - Excluir Administrador
+### TC05 - Excluir Administrador
 1. Descrição: O caso de teste verifica se o administrador foi excluído do banco de dados. 
 2. Pré-Condições: Estar autenticado com um administrador na aplicação.
 3. Pós-Condições: O administrador será excluído do banco de dados.
