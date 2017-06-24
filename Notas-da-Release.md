@@ -12,9 +12,6 @@
   * [v0.3-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/releases/tag/v0.3-alpha)
   * [v0.2-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/releases/tag/v0.2-alpha)
   * [v0.1-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/releases/tag/v0.1-alpha)
-* [Processo](#processo)
-* [Código](#código)
-
 
 ## Issues 
 ### Sprint 0
@@ -90,7 +87,3 @@
 ### Sprint 06
 
 ### Sprint 07
-
-## Processo 
-
-## Código 
