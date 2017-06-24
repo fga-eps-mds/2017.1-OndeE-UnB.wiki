@@ -19,16 +19,16 @@ Algumas estórias não foram entregues por motivo de saúde dos membros envolvid
 |[__[US11]__ Pesquisar Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/33)|:white_check_mark:|
 |[__[US12]__ Cadastrar Departamentos](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/36)|:white_check_mark:|
 |[__[US13]__ Visualizar Departamentos](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/37)|:white_check_mark:|
-|US14 - Excluir Departamentos|:white_check_mark:|
-|US15 - Editar Departamentos|:white_check_mark:|
-|US16 - Pesquisar Departamentos|:white_check_mark:|
-|US18 - Cadastrar Pontos de Acesso|:white_check_mark:|
-|US19 - Visualizar Pontos de Acesso|:white_check_mark:|
-|US21 - Cadastrar Bicicletário|:white_check_mark:|
-|US22 - Visualizar Bicicletários|:white_check_mark:|
-|US23 - Editar Bicicletário|:white_check_mark:|
-|US24 - Remover Bicicletário|:white_check_mark:|
-|US25 - Listar Administrador|:white_check_mark:|
+|[__[US14]__ Excluir Departamentos](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/38)|:white_check_mark:|
+|[__[US15]__ Editar Departamentos](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/39)|:white_check_mark:|
+|[__[US16]__ Pesquisar Departamento](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/40)|:white_check_mark:|
+|[__[US18]__ Cadastrar Pontos de Acesso](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/42)|:white_check_mark:|
+|[__[US19]__ Visualizar Pontos de Acesso](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/43)|:white_check_mark:|
+|[__[US21]__ Cadastrar Bicicletário](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/45)|:white_check_mark:|
+|[__[US22]__ Visualizar Bicicletários](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/46)|:white_check_mark:|
+|[__[US23]__ Editar Bicicletário](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/47)|:white_check_mark:|
+|[__[US24]__ Remover Bicicletário](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/48)|:white_check_mark:|
+|[__[US25]__ Listar Administrador](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/49)|:white_check_mark:|
 
 ### 3. Burndown Chart
 
