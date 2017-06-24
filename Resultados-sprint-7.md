@@ -1,6 +1,6 @@
 ### 1. Relato da Sprint
 
-Essa sprint foi baseada em histórias de melhorias do código como correção de bugs e popular o servidor com informações que o cliente pudesse usar para a entrega.
+Essa sprint foi baseada em histórias de melhorias do código como correção de bugs e popular o servidor com informações que o cliente pudesse usar para a entrega. Os objetivos foram alcançados com sucesso e, caso algum bug não tenha sido detectado, foi criado um formulário de report de bugs no sistema.
 
 ### 2. Resumo da Sprint
 
