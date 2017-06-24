@@ -21,6 +21,15 @@
 | Equipe comuncativa e pró-ativa                                      | Bugs                            |                                           |
 ### 6. Métricas
 
+![Imgur](http://i.imgur.com/VfhqMYg.png)
+
+![Imgur](http://i.imgur.com/niDp5zr.png)
+
+![Imgur](http://i.imgur.com/kCAijoM.png)
+
+![Imgur](http://i.imgur.com/4Vi8kLH.png)
+
+![Imgur](http://i.imgur.com/2TP7kVY.png)
 
 
 ### 7. Quadro de Conhecimento
