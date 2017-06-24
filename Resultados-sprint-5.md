@@ -71,7 +71,7 @@ equipe anda amadurecendo no decorrer do projeto.
 ![Imgur](http://i.imgur.com/XkdDFcL.png)
 
 ### 7. Quadro de Conhecimento
-
+[![Captura de tela de 2017-06-24 12-21-16.png](https://s18.postimg.org/v1fqa0a61/Captura_de_tela_de_2017-06-24_12-21-16.png)](https://postimg.org/image/8cqjafss5/)
 
 ###### Legenda
 
