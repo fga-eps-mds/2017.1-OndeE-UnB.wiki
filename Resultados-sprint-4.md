@@ -18,12 +18,12 @@ Percebe-se, portanto, que apesar da ausência do cliente a sprint foi boa e a eq
 
 | Histórias |  Status |
 | ------- |  :----: |
-|[US27] Checkbox para Filtrar Locais|:white_check_mark:|
-|[US30] Melhorar Responsividade e Sidebar|:white_check_mark:|
-|[US33] Adição da Navbar|:white_check_mark:|
-|[US34] Compartilhar posição|:white_check_mark:|
-|[US07] Cadastrar Salas|:white_check_mark:|
-|[US31] Cadastrar Plantas de Edifícios|:x:|
+|[__[US27]__ Checkbox para Filtrar Locais](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/51)|:white_check_mark:|
+|[__[US30]__ Melhorar Responsividade e Sidebar](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/60)|:white_check_mark:|
+|[__[US33]__ Adição da Navbar](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/68)|:white_check_mark:|
+|[__[US34]__ Compartilhar posição](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/69)|:white_check_mark:|
+|[__[US07]__ Cadastrar Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/26)|:white_check_mark:|
+|[__[US31]__ Cadastrar Plantas de Edifícios](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/66)|:x:|
 
 
 
