@@ -1,6 +1,7 @@
 ## Release 02
 ### Sprint 01
-\[ ]
+# '[ ]'
+# '[x]'
 ### Sprint 02
 ### Sprint 03
 ### Sprint 04
