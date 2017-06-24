@@ -7,7 +7,7 @@ Durante as Sprints foi utilizado no projeto quadros de conhecimento que auxiliav
 
 [![Captura de tela de 2017-06-24 14-56-18.png](https://s1.postimg.org/p0y66a27z/Captura_de_tela_de_2017-06-24_14-56-18.png)](https://postimg.org/image/iahowuf23/)
 
-Para cada Sprint foi verificado o quanto cada integrante do grupo melhorou em relação a sprint passada em determinada área de conhecimento, denominado de Taxa de Melhora (TM). A taxa de melhora é calculada atribuindo um valor de -3 a +3 para cada célula da escala da imagem a cima, diminuindo da TM da sprint anterior.
+Para cada Sprint foi verificado o quanto cada integrante do grupo melhorou em relação a sprint passada em determinada área de conhecimento, denominado de Taxa de Melhora (TM). A taxa de melhora é calculada atribuindo um valor de -3 a +3 para cada célula do quadro de conhecimentos, diminuindo da TM da sprint anterior.
 
 O seguinte quadro representa o resultado geral da melhora do conhecimento do grupo:
 
