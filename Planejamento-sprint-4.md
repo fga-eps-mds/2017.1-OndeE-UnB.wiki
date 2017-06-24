@@ -10,7 +10,7 @@
 ***
 ## 1. Resumo
 
-Nessa Sprint, introduzimos a utilização de questionários como método de investigação. Utilizando um conjunto pequeno de questões configuradas no google forms, com o objetivo de realizar uma sondagem e propiciar uma visão geral da experiência da equipe na Sprint.
+<p align ="justify"> Nessa Sprint, introduzimos a utilização de questionários como método de investigação. Utilizando um conjunto pequeno de questões configuradas no google forms, com o objetivo de realizar uma sondagem e propiciar uma visão geral da experiência da equipe na Sprint.
 
 * **Data do Início da Sprint:** 27/05/2017
 * **Data do Fim da Sprint:** 03/06/2017
@@ -21,7 +21,7 @@ Nessa Sprint, introduzimos a utilização de questionários como método de inve
    * Pontuação total: 34 pontos
 
 ## 2. Objetivo
-Realizar histórias críticas para o projeto que estão atrasadas de sprints anteriores.
+<p align ="justify"> Realizar histórias críticas para o projeto que estão atrasadas de sprints anteriores.
 
 
 ## 3. Papéis
