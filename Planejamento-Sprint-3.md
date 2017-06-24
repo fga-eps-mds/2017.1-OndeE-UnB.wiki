@@ -18,7 +18,7 @@
 
 ## 2. Objetivo
 
-Desenvolvimento de um número maior de histórias, uma vez que os problemas que impediram as entregas nas sprints anteriores foram solucionados.
+<p align ="justify"> Desenvolvimento de um número maior de histórias, uma vez que os problemas que impediram as entregas nas sprints anteriores foram solucionados.
 
 ## 3. Papéis
 
