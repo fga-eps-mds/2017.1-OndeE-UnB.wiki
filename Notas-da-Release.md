@@ -1,5 +1,7 @@
 ## Release 02
 ### Sprint 0
+[v0.1-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/tree/v0.1-alpha)
+
 - [x] [TS01](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/56) - Refatorar Plano de Qualidade e Relatório de Extração das Métricas
 - [x] [TS02](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/55) - Refatorar Plano de Gerência de Configuração de Software
 - [x] [TS03](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/52) - Mapeamento da UnB
@@ -14,6 +16,8 @@
 - [ ] [US04](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/25) -  Marcar Pontos de Trajeto
 
 ### Sprint 02
+[v0.2-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/tree/v0.2-alpha)
+
 - [x] [TS06](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/27) -  Parser MatriculaWeb
 - [x] [US03](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/24) -  Visualizar Informações de Edifício
 - [x] [US02](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/23) -  Pesquisar Edifício
@@ -44,6 +48,8 @@
 - [x] [US25](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/49) -  Listar Administrador
 
 ### Sprint 04
+[v0.3-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/tree/v0.3-alpha)
+
 - [x] [US27](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/51) -  Checkbox para Filtrar Locais
 - [x] [US30](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/60) -  Melhorar Responsividade e Sidebar
 - [x] [US33](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/68) -  Adição da Navbar
@@ -52,6 +58,8 @@
 - [ ] [US31](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/66) -  Cadastrar Plantas de Edifícios
 
 ### Sprint 05
+[v0.4-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/tree/v0.4-alpha)
+
 - [x] [US38](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/86) -  Tutorial
 - [x] [US37](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/72) -  Autocomplete no Formulário de Rotas
 - [x] [US35](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/70) -  Logo do Sistema
