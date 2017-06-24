@@ -51,7 +51,7 @@
 * [Planejamento](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Planejamento-sprint-7)
 * [Resultados](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Resultados-sprint-7)
 
-## Encerramento da Release
+## Encerramento da Release 2
 * [_Release Notes_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Notas-da-Release)
 * [_Postmortem_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Postmortem-R2)
 * [_Resultados Gerais de Métricas_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Resultados-Gerais-de-Métricas)
@@ -101,7 +101,7 @@
 * [Protótipo de Alta Fidelidade](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/Protótipos)
 
 ***
-### Encerramento R1
+### Encerramento da Release 1
 
 * [Folha de Estilo](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/Folha-de-Estilo)
 * [_Postmortem_](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/Postmortem-R1)
