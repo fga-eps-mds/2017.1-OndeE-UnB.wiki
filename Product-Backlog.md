@@ -1,3 +1,7 @@
+Aqui estão encontradas todas as histórias que agregarão valor ao cliente. Optou-se por não disponibilizar aqui a pontuação, uma vez que ela é sujeita a modificações durante o projeto. Para saber suas informações, basta clicar nelas, onde terão informações quanto as pessoas vinculadas a ela, pontuação, sprint, release, critérios de aceitação etc.
+
+## Backlog
+
 | Histórias de Usuário                                                                                                   |
 |------------------------------------------------------------------------------------------------------------------------|
 | [__[US01]__ Inserir Edifícios Reais](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/34)                        |
