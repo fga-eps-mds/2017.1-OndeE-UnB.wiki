@@ -1,6 +1,6 @@
 ### 1. Relato da Sprint
 
-<p align ="justify"> Nessa _sprint_ foram entregues as últimas funcionalidades do sistema. A equipe se encontra em um estado maduro e a gerência se torna cada vez mais fácil. 
+<p align ="justify"> Nessa sprint foram entregues as últimas funcionalidades do sistema. A equipe se encontra em um estado maduro e a gerência se torna cada vez mais fácil. 
 
 ### 2. Resumo da Sprint
 
