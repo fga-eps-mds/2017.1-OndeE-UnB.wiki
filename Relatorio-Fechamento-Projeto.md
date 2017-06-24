@@ -1,4 +1,4 @@
-## Funcionalidades
+## Principais Funcionalidades
 
 ### Visitante
 #### Informações do Edifício
