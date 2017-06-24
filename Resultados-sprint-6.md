@@ -1,11 +1,23 @@
 ### 1. Relato da Sprint
 
+Nessa _sprint_ foram entregues as últimas funcionalidades do sistema. A equipe se encontra em um estado maduro e a gerência se torna cada vez mais fácil. 
 
 ### 2. Resumo da Sprint
 
+|Histórias   | Status  |
+|---|---|
+|[__[US44]__ Nome prédios e salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/108)|:white_check_mark:|
+|[__[US45]__ Form para reportar bug](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/109)|:white_check_mark:|
+|[__[US43]__ Proteção de Erro (Confirmação)](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/105)|:white_check_mark:|
+|[__[US42]__ Notificação](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/104)|:white_check_mark:|
+|[__[US41]__ Identificar Edifício por Imagem (Clique)](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/103)|:white_check_mark:|
+|[__[US43]__ Estilização do mapa](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/107)|:white_check_mark:|
+|[__[US01]__ Inserir Edifícios Reais](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/34)|:white_check_mark:|
+
+
 ### 3. Burndown Chart
 
-
+![Imgur](http://i.imgur.com/Jb4lTQn.png)
 
 ### 4. Velocity
 [![Captura de tela de 2017-06-24 10-42-42.png](https://s16.postimg.org/gpawrhbc5/Captura_de_tela_de_2017-06-24_10-42-42.png)](https://postimg.org/image/hetp3ubvl/)
