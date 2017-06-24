@@ -23,12 +23,12 @@
 
 ### 5. Retrospectiva da Sprint
 
-| Pontos Positivos                                                    | Pontos Negativos                | Pontos de Melhoria                        |
-|---------------------------------------------------------------------|---------------------------------|-------------------------------------------|
-| Projeto mais completo                                               | Ausência de membros nos rituais | Consertar bugs                            |
-| Sprint planejado de acordo com a realidade da equipe (Campus Party) | Devel quebrada                  | Melhorar wiki                             |
-| Pareamento                                                          | Reunião em dia anormal          | Histórias mais curtas por motivo da curta |
-| Equipe comuncativa e pró-ativa                                      | Bugs                            |                                           |
+| Pontos Positivos                     | Pontos Negativos                |
+|--------------------------------------|---------------------------------|
+| Comunicação muito boaUnião da equipe | Ausência de membros nos rituais |
+| Algumas histórias de última hora     |                                 |
+| Pareamento                           |                                 |
+
 ### 6. Métricas
 
 
