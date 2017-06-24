@@ -12,6 +12,9 @@
   * [v0.3-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/releases/tag/v0.3-alpha)
   * [v0.2-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/releases/tag/v0.2-alpha)
   * [v0.1-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/releases/tag/v0.1-alpha)
+  * [v0.1-beta](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/releases/tag/v0.1-beta)
+
+https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/tree/v0.1-beta
 
 ## Issues 
 ### Sprint 0
@@ -94,6 +97,8 @@
 - [x] [US01](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/34) -  Inserir Edifícios Reais
 
 ### Sprint 07
+* [v0.1-beta](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/releases/tag/v0.1-beta)
+
 - [x] [US54](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/131) -  Novos tipos de sala
 - [x] [US53](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/130) -  Colocar Logo
 - [x] [US52](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/129) -  Cadastrar Salas ICC Central
