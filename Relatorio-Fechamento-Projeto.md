@@ -79,6 +79,7 @@ Ainda é possível gerenciar e cadastrar administradores do sistema
 
 ## Bugs identificados
 
+O maiores bugs identificados na nossa aplicação são os gerados pelas rotas. O problema era maior antes da equipe melhorar as rotas de pedestre dentro da UnB pela plataforma [OpenStreetMap](http://www.openstreetmap.org/way/332888307#map=17/-15.76342/-47.86804) . É recomendada a contínua melhora das rotas para sugestões que os pedestres da faculdade usam para possibilitar uma melhor experiência com a aplicação.
 
 ## Pontos a melhorar
 Algumas futuras funcionalidades que poderão ser posteriormente adicionadas ao Onde É? Unb são as seguintes:
