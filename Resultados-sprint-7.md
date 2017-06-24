@@ -1,6 +1,6 @@
 ### 1. Relato da Sprint
 
-Essa sprint foi baseada em histórias de melhorias do código como correção de bugs e popular o servidor com informações que o cliente pudesse usar para a entrega. Os objetivos foram alcançados com sucesso e, caso algum bug não tenha sido detectado, foi criado um formulário de report de bugs no sistema.
+<p align ="justify"> Essa sprint foi baseada em histórias de melhorias do código como correção de bugs e popular o servidor com informações que o cliente pudesse usar para a entrega. Os objetivos foram alcançados com sucesso e, caso algum bug não tenha sido detectado, foi criado um formulário de report de bugs no sistema.
 
 ### 2. Resumo da Sprint
 
@@ -31,7 +31,7 @@ Essa sprint foi baseada em histórias de melhorias do código como correção de
 | Algumas histórias de última hora     |                                 |
 | Pareamento                           |                                 |
 
-Nessa Sprint optou-se por não utilizar a coluna de Ações, pois elas servem para nos guiar para outra sprint e como essa é a última sprint do projeto, foi realizado uma retrospectiva geral do projeto. Ela está encontrada no no [PostMortem](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/Postmortem-R2).
+<p align ="justify"> Nessa Sprint optou-se por não utilizar a coluna de Ações, pois elas servem para nos guiar para outra sprint e como essa é a última sprint do projeto, foi realizado uma retrospectiva geral do projeto. Ela está encontrada no no [PostMortem](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/Postmortem-R2).
 
 ### 6. Métricas
 
@@ -50,4 +50,4 @@ Nessa Sprint optou-se por não utilizar a coluna de Ações, pois elas servem pa
 
 ### 9. Decisões e Comentários
 
-Percebe-se que deixar para popular o banco no final foi uma das melhores estratégias, uma vez que ocorreria muito retrabalho com isso. Durante todo o projeto houveram modificações com validações no banco e nas models. Utilizar o final do projeto para isso foi importante pois nos concentramos e inserir informações que marcaram o diferencial do nosso software como os horários das salas.
+<p align ="justify"> Percebe-se que deixar para popular o banco no final foi uma das melhores estratégias, uma vez que ocorreria muito retrabalho com isso. Durante todo o projeto houveram modificações com validações no banco e nas models. Utilizar o final do projeto para isso foi importante pois nos concentramos e inserir informações que marcaram o diferencial do nosso software como os horários das salas.
