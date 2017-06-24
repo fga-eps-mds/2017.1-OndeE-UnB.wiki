@@ -29,6 +29,8 @@
 | Algumas histórias de última hora     |                                 |
 | Pareamento                           |                                 |
 
+Nessa Sprint optou-se por não utilizar a coluna de Ações, pois elas servem para nos guiar para outra sprint e como essa é a última sprint do projeto, foi realizado uma retrospectiva geral do projeto. Ela está encontrada no no [PostMortem](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/Postmortem-R2).
+
 ### 6. Métricas
 
 
