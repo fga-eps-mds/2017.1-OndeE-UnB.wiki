@@ -1,5 +1,7 @@
 ## Principais Funcionalidades
 
+Neste documento identificaremos ao cliente as funcionalidades entregues, tanto de administrador quanto de visitante, explicitaremos os bugs encontrados e mostraremos as principais funcionalidades a seres desenvolvidas posteriormente.
+
 ### Visitante
 #### Informações do Edifício
 
