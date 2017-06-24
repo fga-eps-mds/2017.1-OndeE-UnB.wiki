@@ -1,18 +1,12 @@
 ### 1. Relato da Sprint
 
-<p align ="justify"> Após ser realizado uma sprint de 2 semanas, decidiu-se voltar a realizar sprints semanais, isso porque a produtividade da equipe se demonstrou mais produtiva com sprints de uma semana.
-
-<p align ="justify"> Acreditamos que a principal desvantagem de realizar uma sprint de uma semana seja o percentual do tempo gasto em reuniões (com relação ao tempo total dedicado a disciplina). Dessa forma, tentamos minimizar este impacto, controlando melhor a duração das reuniões.
-
-<p align ="justify"> Outra medida tomada durante essa sprint, foi a realização de chamadas durante as reuniões, visto que um número significativo de integrantes estava faltando as reuniões. Apesar de a sprint ser mais curta, o grupo se integrou bem e se sentiu bem durante o desenvolvimento da sprint. 
-
-<p align ="justify"> Outro aspecto interessante a ser citado, é que a equipe se sentiu mais motivada e interessada do que na sprint anterior. Isso ocorreu por uma série de motivos, alguns deles são: menos provas e trabalhos a serem entregues na semana e o sistema sendo produzido está muito mais próximo do que esperamos entregar para a release 2.
-
-<p align ="justify"> Mais um ponto positivo a ser evidenciado foi a aplicação dos questionários, que foram bem recebidos pela equipe e cumpriram com o papel de fornecer uma visão interpessoal da equipe analisando as experiências de cada um de uma forma geral. Com esse feedback positivo, foi decidido continuar com a utilização dos questionários nas sprints seguintes.
-
-<p align ="justify"> Um aspecto negativo dessa sprint foi a ausência do cliente. Tentamos fazer contato com o Cliente, foram enviados diversos e-mails, mas ele não nos respondeu. Na próxima semana, tentaremos encontrá-lo presencialmente.
-
-<p align ="justify"> Percebe-se, portanto, que apesar da ausência do cliente a sprint foi boa e a equipe se sente mais satisfeita.
+Após ser realizado uma sprint de 2 semanas, decidiu-se voltar a realizar sprints semanais, isso porque a produtividade da equipe se demonstrou mais produtiva com sprints de uma semana.
+Acreditamos que a principal desvantagem de realizar uma sprint de uma semana seja o percentual do tempo gasto em reuniões (com relação ao tempo total dedicado a disciplina). Dessa forma, tentamos minimizar este impacto, controlando melhor a duração das reuniões.
+Outra medida tomada durante essa sprint, foi a realização de chamadas durante as reuniões, visto que um número significativo de integrantes estava faltando as reuniões. Apesar de a sprint ser mais curta, o grupo se integrou bem e se sentiu bem durante o desenvolvimento da sprint.
+Outro aspecto interessante a ser citado, é que a equipe se sentiu mais motivada e interessada do que na sprint anterior. Isso ocorreu por uma série de motivos, alguns deles são: menos provas e trabalhos a serem entregues na semana e o sistema sendo produzido está muito mais próximo do que esperamos entregar para a release 2.
+Mais um ponto positivo a ser evidenciado foi a aplicação dos questionários, que foram bem recebidos pela equipe e cumpriram com o papel de fornecer uma visão interpessoal da equipe analisando as experiências de cada um de uma forma geral. Com esse feedback positivo, foi decidido continuar com a utilização dos questionários nas sprints seguintes.
+Um aspecto negativo dessa sprint foi a ausência do cliente. Tentamos fazer contato com o Cliente, foram enviados diversos e-mails, mas ele não nos respondeu. Na próxima semana, tentaremos encontrá-lo presencialmente.
+Percebe-se, portanto, que apesar da ausência do cliente a sprint foi boa e a equipe se sente mais satisfeita.
 
 ### 2. Resumo da Sprint
 
@@ -62,9 +56,9 @@
 ![Imgur](http://i.imgur.com/lUng4Kx.png)
 
 #### Resumo das Métricas
-<p align ="justify"> Na coleta de métricas desse sprint, temos o resultado da primeira ação tomada. O código foi modularizado, facilitando seu entendimento e manutenibilidade. Assim podemos ver que a quantidade de linhas totais subiu e mesmo assim a quantidade de linhas por arquivo caiu.
+Na coleta de métricas desse sprint, temos o resultado da primeira ação tomada. O código foi modularizado, facilitando seu entendimento e manutenibilidade. Assim podemos ver que a quantidade de linhas totais subiu e mesmo assim a quantidade de linhas por arquivo caiu.
 
-<p align ="justify"> Em relação a quantidade de linhas e complexidade, ainda temos o mesmo problema citado na sprint anterior sobre o arquivo de rotas (routes.js). A equipe percebeu que o número de funcionalidades restantes estava reduzindo e por isso decidiu realizar melhorias nesse arquivo na próxima sprint.
+Em relação a quantidade de linhas e complexidade, ainda temos o mesmo problema citado na sprint anterior sobre o arquivo de rotas (routes.js). A equipe percebeu que o número de funcionalidades restantes estava reduzindo e por isso decidiu realizar melhorias nesse arquivo na próxima sprint.
 
 ### 7. Quadro de Conhecimento
 [![Captura de tela de 2017-06-04 22-34-00.png](https://s16.postimg.org/muh46jyh1/Captura_de_tela_de_2017-06-04_22-34-00.png)](https://postimg.org/image/66pm423pd/)
@@ -78,4 +72,4 @@
 
 ### 9. Decisões e Comentários
 
-<p align ="justify"> Pode-se perceber uma alta produtividade da equipe nessa sprint, principalmente pelo adição do TimeBox onde as reuniões foram controladas por tempo e mais objetivas. Uma outra ferramenta utilizada foi a cobrança de chamada, o que resultou numa presença maior dos integrantes nas reuniões e melhor localizaram-os no andamento do projeto.
+Pode-se perceber uma alta produtividade da equipe nessa sprint, principalmente pelo adição do TimeBox onde as reuniões foram controladas por tempo e mais objetivas. Uma outra ferramenta utilizada foi a cobrança de chamada, o que resultou numa presença maior dos integrantes nas reuniões e melhor localizaram-os no andamento do projeto.

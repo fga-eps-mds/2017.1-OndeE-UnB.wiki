@@ -18,7 +18,7 @@
 
 ## 2. Objetivo
 
-<p align ="justify"> O objetivo dessa Sprint é testar principalmente em javascript as dívidas da Sprint 1.
+O objetivo dessa Sprint é testar principalmente em javascript as dívidas da Sprint 1.
 
 ## 3. Papéis
 

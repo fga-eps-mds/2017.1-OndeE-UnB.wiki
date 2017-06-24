@@ -19,7 +19,7 @@
 
 ## 2. Objetivo
 
-<p align ="justify"> O objetivo dessa Sprint é melhorar a documentação do projeto e melhorar código.
+O objetivo dessa Sprint é melhorar a documentação do projeto e melhorar código.
 
 ## 3. Papéis
 
@@ -37,7 +37,7 @@
 * [__[TS04]__ Refatorar Código](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/53)
 * [__[TS07]__ Teste Javascript](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/54)
 
-<p align ="justify"> Critérios de Aceitação: As issues do Codeclimate devem diminuir em 60%, Deve ser aplicada uma Folha de estilo.
+Critérios de Aceitação: As issues do Codeclimate devem diminuir em 60%, Deve ser aplicada uma Folha de estilo.
 
 
 ## 5. Pareamento

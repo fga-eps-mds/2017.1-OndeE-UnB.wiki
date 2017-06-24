@@ -1,6 +1,6 @@
 ### 1. Relato da Sprint
 
-<p align ="justify"> Nessa <i>sprint</i> foram entregues as últimas funcionalidades do sistema. A equipe se encontra em um estado maduro e a gerência se torna cada vez mais fácil. 
+Nessa <i>sprint</i> foram entregues as últimas funcionalidades do sistema. A equipe se encontra em um estado maduro e a gerência se torna cada vez mais fácil.
 
 ### 2. Resumo da Sprint
 
@@ -56,4 +56,4 @@
 
 ### 9. Decisões e Comentários
 
-<p align ="justify"> Para essa <i>sprint</i> observa-se que o projeto está ficando cada vez mais fiel ao planejamento do grupo. Problemas ocorrem devido à ausência de alguns membros durante a <i>sprint</i> e um erro de última hora que foi preciso ser solucionado. O pareamento foi novamente destaque entre as boas decisões do planejamento da <i>sprint</i>. Historias importantes para a funcionalidade da aplicação foram concluídas. Focar em cadastrar mais edifícios para a inclusão salas, o que foi uma boa estratégia como foi citado assim bugs foram solucionados. 
+Para essa <i>sprint</i> observa-se que o projeto está ficando cada vez mais fiel ao planejamento do grupo. Problemas ocorrem devido à ausência de alguns membros durante a <i>sprint</i> e um erro de última hora que foi preciso ser solucionado. O pareamento foi novamente destaque entre as boas decisões do planejamento da <i>sprint</i>. Historias importantes para a funcionalidade da aplicação foram concluídas. Focar em cadastrar mais edifícios para a inclusão salas, o que foi uma boa estratégia como foi citado assim bugs foram solucionados.

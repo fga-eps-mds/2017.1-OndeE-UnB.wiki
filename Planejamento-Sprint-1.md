@@ -19,7 +19,7 @@
 
 ## 2. Objetivo
 
-<p align ="justify">O objetivo dessa Sprint é melhorar as funcionalidades relacionadas aos edifícios e rotas e começar a funcionalidade relacionada a salas.
+O objetivo dessa Sprint é melhorar as funcionalidades relacionadas aos edifícios e rotas e começar a funcionalidade relacionada a salas.
 
 ## 3. Papéis
 

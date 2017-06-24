@@ -1,6 +1,6 @@
 ### 1. Relato da Sprint
 
-<p align ="justify"> Essa sprint foi baseada em histórias de melhorias do código como correção de bugs e popular o servidor com informações que o cliente pudesse usar para a entrega. Os objetivos foram alcançados com sucesso e, caso algum bug não tenha sido detectado, foi criado um formulário de report de bugs no sistema.
+Essa sprint foi baseada em histórias de melhorias do código como correção de bugs e popular o servidor com informações que o cliente pudesse usar para a entrega. Os objetivos foram alcançados com sucesso e, caso algum bug não tenha sido detectado, foi criado um formulário de report de bugs no sistema.
 
 ### 2. Resumo da Sprint
 
@@ -48,4 +48,4 @@ Nessa Sprint optou-se por não utilizar a coluna de Ações, pois elas servem pa
 
 ### 9. Decisões e Comentários
 
-<p align ="justify"> Percebe-se que deixar para popular o banco no final foi uma das melhores estratégias, uma vez que ocorreria muito retrabalho com isso. Durante todo o projeto houveram modificações com validações no banco e nas models. Utilizar o final do projeto para isso foi importante pois nos concentramos e inserir informações que marcaram o diferencial do nosso software como os horários das salas.
+Percebe-se que deixar para popular o banco no final foi uma das melhores estratégias, uma vez que ocorreria muito retrabalho com isso. Durante todo o projeto houveram modificações com validações no banco e nas models. Utilizar o final do projeto para isso foi importante pois nos concentramos e inserir informações que marcaram o diferencial do nosso software como os horários das salas.

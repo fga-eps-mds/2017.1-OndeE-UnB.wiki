@@ -1,6 +1,6 @@
 ### 1. Relato da Sprint
 
-<p align ="justify">Após a realização de um treinamento de testes em javascript, mais precisamente testes de aceitação, as histórias de dívida técnica foram concluídas com sucesso.
+Após a realização de um treinamento de testes em javascript, mais precisamente testes de aceitação, as histórias de dívida técnica foram concluídas com sucesso.
 
 ### 2. Resumo da Sprint
 
@@ -16,10 +16,10 @@
 
 ### Histórias Não Concluídas
 * [US07] - Cadastrar Salas
-   * História não foi concluída por motivos de saúde dos membros responsáveis. 
+   * História não foi concluída por motivos de saúde dos membros responsáveis.
 * [US12] - Cadastrar Departamentos
-   * História não foi concluída porque a funcionalidade e os testes não estavam prontos. 
-* [US17] - Cadastro de Administradores 
+   * História não foi concluída porque a funcionalidade e os testes não estavam prontos.
+* [US17] - Cadastro de Administradores
    * História não foi concluída por falta de testes de aceitação.
 
 ### 3. Burndown Chart
@@ -48,9 +48,9 @@
 ![Imgur](http://i.imgur.com/KkXXkN4.png)
 
 #### Resumo das Métricas
-<p align ="justify">Houve um acréscimo de linhas considerável durante essa sprint. Em relação à linhas de código, o arquivo de rotas (routes.js) apresentou uma concentração grande de linhas em um único arquivo, porém a equipe decidiu não tomar nenhuma decisão relacionada à esse resultado, por achar mais importante desenvolver novas funcionalidades.
+Houve um acréscimo de linhas considerável durante essa sprint. Em relação à linhas de código, o arquivo de rotas (routes.js) apresentou uma concentração grande de linhas em um único arquivo, porém a equipe decidiu não tomar nenhuma decisão relacionada à esse resultado, por achar mais importante desenvolver novas funcionalidades.
 
-<p align ="justify">Em relação à complexidade, o arquivo de rotas (routes.js) apresentou uma complexidade elevada e seria necessária uma correção, porém nenhuma decisão foi tomada nessa sprint.
+Em relação à complexidade, o arquivo de rotas (routes.js) apresentou uma complexidade elevada e seria necessária uma correção, porém nenhuma decisão foi tomada nessa sprint.
 
 ### 7. Quadro de Conhecimento
 
@@ -62,4 +62,4 @@
 
 ### 8. Decisões e Comentários
 
-<p align=justify>Após ser dado o treinamento de Javascript as histórias que eram devidas começaram a serem entregues. Porém, Problemas em relação a métricas de complexidade e linhas de código foram notados. Com isso, será averiguado o arquivo routes.js. O pareamento foi um ponto forte nessa Sprint para completar as histórias, e também, os integrantes estão começando a se familiarizar com os testes de aceitação de javascript. Foi observado a necessidade de uma Sprint de duas semanas devido, principalmente, à sobrecarga de membros com outas matérias, o que também é valido para a terceira Sprint testar o que o grupo acha que irá funcionar. Foi estabelecido também um canal no Slack de Daily Meetings para substituir os dias que não podemos nos encontrar fisicamente, o que era um problema.
+Após ser dado o treinamento de Javascript as histórias que eram devidas começaram a serem entregues. Porém, Problemas em relação a métricas de complexidade e linhas de código foram notados. Com isso, será averiguado o arquivo routes.js. O pareamento foi um ponto forte nessa Sprint para completar as histórias, e também, os integrantes estão começando a se familiarizar com os testes de aceitação de javascript. Foi observado a necessidade de uma Sprint de duas semanas devido, principalmente, à sobrecarga de membros com outas matérias, o que também é valido para a terceira Sprint testar o que o grupo acha que irá funcionar. Foi estabelecido também um canal no Slack de Daily Meetings para substituir os dias que não podemos nos encontrar fisicamente, o que era um problema.

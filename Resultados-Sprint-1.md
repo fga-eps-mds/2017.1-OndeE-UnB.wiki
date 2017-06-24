@@ -1,10 +1,10 @@
 ### 1. Relato da Sprint
 
-<p align ="justify">Não foi concluída nenhuma história nessa sprint, porém aprendemos muito. O kanban do _zenhub_ nos mostra que as histórias planejadas eram muito complexas para a duração da sprint e mostra que testes em javascript ainda são uma grande dificuldade para a equipe.
+Não foi concluída nenhuma história nessa sprint, porém aprendemos muito. O kanban do _zenhub_ nos mostra que as histórias planejadas eram muito complexas para a duração da sprint e mostra que testes em javascript ainda são uma grande dificuldade para a equipe.
 
-<p align ="justify">Foi decidido não quebrar as histórias e futuramente aumentar a duração da sprint para que sejam entregued as histórias no tempo planejado.
+Foi decidido não quebrar as histórias e futuramente aumentar a duração da sprint para que sejam entregued as histórias no tempo planejado.
 
-<p align ="justify">Durante essa sprint, foi adotado que uma milestone é uma sprint e essa milestone possui histórias relacionadas, que quando concluídas, encerram aquela milestone.
+Durante essa sprint, foi adotado que uma milestone é uma sprint e essa milestone possui histórias relacionadas, que quando concluídas, encerram aquela milestone.
 
 ### 2. Resumo da Sprint
 
@@ -19,7 +19,7 @@
 ### Histórias Não Concluídas
 * [TS06] Parser MatriculaWeb
    * A equipe não terminou de coletar todas as informações necessárias para completar o parse (Informações sobre o local e horário de cada matérias ministradas no campus).
-* [US02, US03, US04, US07] 
+* [US02, US03, US04, US07]
    * Histórias não foram concluídas por falta de testes e também devido a agenda lotada da maioria dos membros do grupo.
 
 ### 3. Burndown Chart
@@ -41,7 +41,7 @@
 
 ### 6. Métricas
 
-<p align ="justify">Por não ter sido entregue nenhuma nova funcionalidade, optou-se por não coletar métricas.
+Por não ter sido entregue nenhuma nova funcionalidade, optou-se por não coletar métricas.
 
 ### 7. Quadro de Conhecimento
 
@@ -53,4 +53,4 @@
 
 ### 8. Decisões e Comentários
 
-<p align=justify>Testes em javascript se tornaram um gargalo para o desenvolvimento das histórias, não podemos retirar os testes pois isso não agrega valor ao cliente. Será incentivado que os membros procurem informações sobre testes em javascript e também deverá ser feito um treinamento para a equipe. Mesmo assim, foi notado que o conhecimento dos integrantes começou a aumentar, por outro lado os que achavam que sabiam determinado conteúdo atribuíram uma variação negativa de conhecimento em relação a Sprint passada, e isso é válido.
+Testes em javascript se tornaram um gargalo para o desenvolvimento das histórias, não podemos retirar os testes pois isso não agrega valor ao cliente. Será incentivado que os membros procurem informações sobre testes em javascript e também deverá ser feito um treinamento para a equipe. Mesmo assim, foi notado que o conhecimento dos integrantes começou a aumentar, por outro lado os que achavam que sabiam determinado conteúdo atribuíram uma variação negativa de conhecimento em relação a Sprint passada, e isso é válido.
