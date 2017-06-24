@@ -1,10 +1,10 @@
 ### 1. Relato da Sprint
 
-Não foi concluída nenhuma história nessa sprint, porém aprendemos muito. O kanban do _zenhub_ nos mostra que as histórias planejadas eram muito complexas para a duração da sprint e mostra que testes em javascript ainda são uma grande dificuldade para a equipe.
+<p align ="justify">Não foi concluída nenhuma história nessa sprint, porém aprendemos muito. O kanban do _zenhub_ nos mostra que as histórias planejadas eram muito complexas para a duração da sprint e mostra que testes em javascript ainda são uma grande dificuldade para a equipe.
 
-Foi decidido não quebrar as histórias e futuramente aumentar a duração da sprint para que sejam entregued as histórias no tempo planejado.
+<p align ="justify">Foi decidido não quebrar as histórias e futuramente aumentar a duração da sprint para que sejam entregued as histórias no tempo planejado.
 
-Durante essa sprint, foi adotado que uma milestone é uma sprint e essa milestone possui histórias relacionadas, que quando concluídas, encerram aquela milestone.
+<p align ="justify">Durante essa sprint, foi adotado que uma milestone é uma sprint e essa milestone possui histórias relacionadas, que quando concluídas, encerram aquela milestone.
 
 ### 2. Resumo da Sprint
 
@@ -41,7 +41,7 @@ Durante essa sprint, foi adotado que uma milestone é uma sprint e essa mileston
 
 ### 6. Métricas
 
-Por não ter sido entregue nenhuma nova funcionalidade, optou-se por não coletar métricas.
+<p align ="justify">Por não ter sido entregue nenhuma nova funcionalidade, optou-se por não coletar métricas.
 
 ### 7. Quadro de Conhecimento
 
