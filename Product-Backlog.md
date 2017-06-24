@@ -43,7 +43,6 @@ Aqui estão encontradas todas as histórias que agregarão valor ao cliente. Opt
 | [__[US42]__ Notificação](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/104)                                   |
 | [__[US43]__ Proteção de Erro (Confirmação)](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/105)                |
 | [__[US44]__ Nome prédios e salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/108)                          |
-| [__[US45]__ Form para reportar bug](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/109)                        |
 | [__[US59]__ Estilização do mapa](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/107)|
 
 
