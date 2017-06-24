@@ -49,7 +49,7 @@
 - [x] [US33](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/68) -  Adição da Navbar
 - [x] [US34](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/69) -  Compartilhar posição
 - [x] [US07](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/26) -  Cadastrar Salas
-- [] [US31](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/66) -  Cadastrar Plantas de Edifícios
+- [ ] [US31](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/66) -  Cadastrar Plantas de Edifícios
 
 ### Sprint 05
 - [x] [US38](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/86) -  Tutorial
