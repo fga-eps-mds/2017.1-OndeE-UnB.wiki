@@ -25,6 +25,10 @@ Percebe-se, portanto, que apesar da ausência do cliente a sprint foi boa e a eq
 |[__[US07]__ Cadastrar Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/26)|:white_check_mark:|
 |[__[US31]__ Cadastrar Plantas de Edifícios](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/66)|:x:|
 
+### Histórias Não Concluídas
+
+* [US31] Cadastrar Plantas de Edifícios
+     * A história precisou ser refeita por não ter sido entregue de um jeito "ótimo"
 
 
 ### 3. Burndown Chart
