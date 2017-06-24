@@ -80,4 +80,11 @@ Ainda é possível gerenciar e cadastrar administradores do sistema
 
 
 ## Pontos a melhorar
+Algumas futuras funcionalidades que poderão ser posteriormente adicionadas ao Onde É? Unb são as seguintes:
+
+* Colocar imagens dos pontos de informação, como as lanchonetes, bicicletários etc.
+* Colocar um sistema de usuários onde visitantes teriam suas próprias contas e poderiam contribuir para a aplicação
+* Cadastro de salas por estudantes
+* Opções de tutorial, responsivo de acordo com a plataforma e a própria aplicação setaria o tutorial para cada tipo de aparelho
+* A criação de um framework para ser possível aumentar a abrangência da aplicação
 
