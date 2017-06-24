@@ -1,13 +1,15 @@
 
 ## Questionários
 
-Os questionários da equipe foram estabelecidos para acompanhar dados sobre a equipe que podem resultar em riscos para o projeto e ajudar na tomada de decisões futuras. As questões do questionário estão relacionados ao pareamento, integração, motivação e mudanças respectivas a cada Sprint. As questões foram:
+<p align="justify">Os questionários da equipe foram estabelecidos para acompanhar dados sobre a equipe que podem resultar em riscos para o projeto e ajudar na tomada de decisões futuras. As questões do questionário estão relacionados ao pareamento, integração, motivação e mudanças respectivas a cada Sprint. 
+
+As questões estabelecidas foram:
 
 * 1) Como você avalia a sua interação com sua dupla de pareamento durante a ultima sprint?
 * 2) Avalie de 0 a 5 o quão bom você considera a sua integração e comunicação com o restante da equipe durante essa sprint.
 * 3) De forma geral, você se sentiu bem no desenvolvimento das atividades dessa Sprint?
 
-Já em relação as mudanças implementadas nas Sprints foram elas:
+<p align="justify">Já as mudanças implementadas nas Sprints foram:
 
 * Sprint 3: Sprint de duas semanas
 * Sprint 4: Reunião Time-box, Sprint de uma semana, 
@@ -15,11 +17,11 @@ Já em relação as mudanças implementadas nas Sprints foram elas:
 * Sprint 6: Voltar para alterações estabelecidas na Sprint 4
 * Sprint 7: Mudanças foram mantidas
 
-A imagem a seguir representa os resultados relacionados a aceitação de cada quesito do questionário.
+<p align="justify">A imagem a seguir representa os resultados relacionados a aceitação de cada quesito do questionário.
 
 [![Captura de tela de 2017-06-24 16-36-09.png](https://s30.postimg.org/mqb1c7zfl/Captura_de_tela_de_2017-06-24_16-36-09.png)](https://postimg.org/image/mdjn61h5p/)
 
-No Eixo X estão sendo representadas as Sprints a partir da 3 pois na mesma foi implementado o questionário, no Eixo Y estão representados os valores médios de cada resposta atribuída pelas respostas, de 0 a 5, em que 5 representa uma maior aceitação.
+<p align="justify">No Eixo X estão sendo representadas as Sprints a partir da 3 pois na mesma foi implementado o questionário, no Eixo Y estão representados os valores médios de cada resposta atribuída pelas respostas, de 0 a 5, em que 5 representa uma maior aceitação.
 
 ## Melhora do Conhecimento
 
