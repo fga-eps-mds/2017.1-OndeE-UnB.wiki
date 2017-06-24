@@ -5,8 +5,12 @@
 | [__[US03]__ Visualizar Informações de Edifício](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/24)             |
 | [__[US04]__ Refatorar Código](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/53)                               |
 | [__[US05]__ Marcar Trajeto de Acordo com Localização Atual](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/28) |
+| [__[US06]__ Visualizar Informações do Trajeto](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/29)|
 | [__[US07]__ Cadastrar Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/26)                                |
+| [__[US08]__ Visualizar Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/30)|
 | [__[US09]__ Editar Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/31)                                   |
+| [__[US10]__ Excluir Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/32)
+|
 | [__[US11]__ Pesquisar Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/33)                                |
 | [__[US12]__ Cadastrar Departamentos](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/36)                        |
 | [__[US13]__ Visualizar Departamentos](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/37)                       |
@@ -22,6 +26,7 @@
 | [__[US24]__ Remover Bicicletário](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/48)                           |
 | [__[US25]__ Listar Administrador](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/49)                           |
 | [__[US27]__ Checkbox para Filtrar Locais](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/51)                   |
+| [__[US28]__ Disponibilizar dados matricula web](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/pull/119) |
 | [__[US30]__ Melhorar Responsividade e Sidebar](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/60)              |
 | [__[US31]__ Cadastrar Plantas de Edifícios](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/66)                 |
 | [__[US33]__ Adição da Navbar](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/68)                               |
@@ -36,6 +41,7 @@
 | [__[US43]__ Proteção de Erro (Confirmação)](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/105)                |
 | [__[US44]__ Nome prédios e salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/108)                          |
 | [__[US45]__ Form para reportar bug](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/109)                        |
+| [__[US59]__ Estilização do mapa](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/107)|
 
 
 | Histórias Técnicas                                                                                                                        |
