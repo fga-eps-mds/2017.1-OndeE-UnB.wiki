@@ -6,13 +6,13 @@ Após a realização de um treinamento de testes em javascript, mais precisament
 
 | Histórias |  Status |
 | ------- |  :----: |
-|TS06 - Parser MatriculaWeb|:white_check_mark:|
-|US03 - Visualizar Informações de Edifício|:white_check_mark:|
-|US02 - Pesquisar Edifício|:white_check_mark:|
-|US07 - Cadastrar Salas|:x:|
-|US04 - Marcar Pontos de Trajeto|:white_check_mark:|
-|US12 - Cadastrar Departamentos|:x:|
-|US17 - Cadastro de Administradores|:x:|
+|[__[TS06]__ Parser MatriculaWeb](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/pull/75)|:white_check_mark:|
+|[__[US03]__ Visualizar Informações de Edifício](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/24)|:white_check_mark:|
+|[__[US02]__ Pesquisar Edifício](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/23)|:white_check_mark:|
+|[__[US07]__ Cadastrar Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/26)|:x:|
+|[__[US04]__ Refatorar Código](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/53)|:white_check_mark:|
+|[__[US12]__ Cadastrar Departamentos](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/36)|:x:|
+|[__[US17]__ Cadastro de Administradores](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/41)|:x:|
 
 ### 3. Burndown Chart
 
