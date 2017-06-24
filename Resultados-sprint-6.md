@@ -50,8 +50,8 @@ Nessa _sprint_ foram entregues as últimas funcionalidades do sistema. A equipe 
 
 [![Captura de tela de 2017-05-18 13-23-16.png](https://s24.postimg.org/d625j7q5h/Captura_de_tela_de_2017-05-18_13-23-16.png)](https://postimg.org/image/exv4e49i9/)
 
-### 7. Resultado do Questionário
+### 8. Resultado do Questionário
 
 [![Captura de tela de 2017-06-24 12-41-51.png](https://s7.postimg.org/qlplm0857/Captura_de_tela_de_2017-06-24_12-41-51.png)](https://postimg.org/image/ui2xhzt4n/)
 
-### 8. Decisões e Comentários
+### 9. Decisões e Comentários
