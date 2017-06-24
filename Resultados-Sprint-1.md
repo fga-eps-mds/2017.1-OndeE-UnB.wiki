@@ -53,4 +53,4 @@
 
 ### 8. Decisões e Comentários
 
-<p align=justify>Testes em javascript se tornaram um gargalo para o desenvolvimento das histórias, não podemos retirar os testes pois isso não agrega valor ao cliente. Será incentivado que os membros procurem informações sobre testes em javascript e também deverá ser feito um treinamento para a equipe. Mesmo assim, foi reparado que o conhecimento dos integrantes começou a aumentar, por outro lado os que achavam que sabiam determinado conteúdo atribuíram uma variação negativa de conhecimento em relação a Sprint passada, e isso é válido.
+<p align=justify>Testes em javascript se tornaram um gargalo para o desenvolvimento das histórias, não podemos retirar os testes pois isso não agrega valor ao cliente. Será incentivado que os membros procurem informações sobre testes em javascript e também deverá ser feito um treinamento para a equipe. Mesmo assim, foi notado que o conhecimento dos integrantes começou a aumentar, por outro lado os que achavam que sabiam determinado conteúdo atribuíram uma variação negativa de conhecimento em relação a Sprint passada, e isso é válido.
