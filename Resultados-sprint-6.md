@@ -8,7 +8,7 @@
 
 
 ### 4. Velocity
-
+[![Captura de tela de 2017-06-24 10-42-42.png](https://s16.postimg.org/gpawrhbc5/Captura_de_tela_de_2017-06-24_10-42-42.png)](https://postimg.org/image/hetp3ubvl/)
 
 
 ### 5. Retrospectiva da Sprint
