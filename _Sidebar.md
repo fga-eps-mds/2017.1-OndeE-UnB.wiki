@@ -100,7 +100,6 @@
 * [Especificação Suplementar](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 * [Protótipo de Alta Fidelidade](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/Protótipos)
 
-***
 ### Encerramento da Release 1
 
 * [Folha de Estilo](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/Folha-de-Estilo)
