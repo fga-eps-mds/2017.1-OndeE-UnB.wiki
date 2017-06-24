@@ -64,7 +64,7 @@ Percebe-se, portanto, que apesar da ausência do cliente a sprint foi boa e a eq
 #### Resumo das Métricas
 Na coleta de métricas desse sprint, temos o resultado da primeira ação tomada. O código foi modularizado, facilitando seu entendimento e manutenibilidade. Assim podemos ver que a quantidade de linhas totais subiu e mesmo assim a quantidade de linhas por arquivo caiu.
 
-Em relação a quantidade de linhas e complexidade, ainda temos o mesmo problema citado na sprint anterior sobre o arquivo de rotas (routes.js). A equipe novamente priorizou novas funcionalidades e adiou a correção desse arquivo.
+Em relação a quantidade de linhas e complexidade, ainda temos o mesmo problema citado na sprint anterior sobre o arquivo de rotas (routes.js). A equipe percebeu que o número de funcionalidades restantes estava reduzindo e por isso decidiu realizar melhorias nesse arquivo na próxima sprint.
 
 ### 7. Quadro de Conhecimento
 [![Captura de tela de 2017-06-04 22-34-00.png](https://s16.postimg.org/muh46jyh1/Captura_de_tela_de_2017-06-04_22-34-00.png)](https://postimg.org/image/66pm423pd/)
