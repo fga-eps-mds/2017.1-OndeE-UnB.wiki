@@ -44,6 +44,23 @@
 - [x] [US25](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/49) -  Listar Administrador
 
 ### Sprint 04
+- [x] [US27](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/51) -  Checkbox para Filtrar Locais
+- [x] [US30](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/60) -  Melhorar Responsividade e Sidebar
+- [x] [US33](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/68) -  Adição da Navbar
+- [x] [US34](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/69) -  Compartilhar posição
+- [x] [US07](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/26) -  Cadastrar Salas
+- [] [US31](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/66) -  Cadastrar Plantas de Edifícios
+
 ### Sprint 05
+- [x] [US38](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/86) -  Tutorial
+- [x] [US37](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/72) -  Autocomplete no Formulário de Rotas
+- [x] [US35](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/70) -  Logo do Sistema
+- [x] [US28](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/35) -  Disponibilizar dados MatriculaWeb
+- [x] [US40](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/83) -  Traduzir instruções das rotas
+- [x] [US39](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/88) -  Visualizar Informações de Salas
+- [ ] [TS11](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/pull/118) -  Refatorar Testes de Model e Controller
+- [x] [TS10](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/87) -  Refatorar Arquivo de Rotas (Js)
+
 ### Sprint 06
+
 ### Sprint 07
