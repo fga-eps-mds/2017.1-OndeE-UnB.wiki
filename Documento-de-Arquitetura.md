@@ -106,36 +106,33 @@
 ### 4.3 Descrição dos Casos de Uso  
 
 **UC01 - Manter Edifícios** 
-<p align ="justify">Este caso de uso se refere ao cadastro, atualização e destruição do objeto edifício no sistema.  
+<p align ="justify">Este caso de uso se refere ao cadastro, atualização e destruição do objeto edifício no sistema.   
 
-**UC02 - Manter Departamentos**  
-<p align ="justify">Este caso de uso se refere ao cadastro,  atualização e destruição do objeto departamento no sistema.  
-
-**UC03 - Manter Salas**  
+**UC02 - Manter Salas**  
 <p align ="justify">Este caso de uso se refere ao cadastro, leitura, atualização e destruição do objeto edifício no sistema.  
 
-**UC04 - Manter Bicicletários**  
+**UC03 - Manter Bicicletários**  
 <p align ="justify">Este caso de uso se refere ao cadastro,  atualização e destruição do objeto bicicletário no sistema.  
 
-**UC05 - Manter Pontos de Acesso**  
+**UC04 - Manter Pontos de Acesso**  
 <p align ="justify">Este caso de uso se refere ao cadastro, atualização e destruição do objeto ponto de acesso no sistema.  
 
-**UC06 - Visualizar Informações**  
+**UC05 - Visualizar Informações**  
 <p align ="justify">Este caso de uso se refere a visualização das informações sobre os pontos cadastrados no mapa, pelo usuário quando este clica em um dos itens expostos no mapa.   
 
-**UC07 - Visualizar Trajeto**  
+**UC06 - Visualizar Trajeto**  
 <p align ="justify">Este caso de uso se refere ao cálculo do trajeto entre edifícios no mapa do campus  após escolhidos pelo usuário.   
 
-**UC08 - Procurar Locais no Campus**  
+**UC07 - Procurar Locais no Campus**  
 <p align ="justify">Este caso de uso se refere a pesquisa por um local no mapa da universidade após escolhido pelo usuário.  
 
-**UC09 - Visualizar Mapa do Campus**  
+**UC08 - Visualizar Mapa do Campus**  
 <p align ="justify">Este caso de uso se refere ao ato de mostrar o mapa do Campus junto com os itens nele cadastrados ao usuário.  
 
-**UC10 - Fazer Login**  
+**UC09 - Fazer Login**  
 <p align ="justify">O caso de uso é destinado ao administrador para efetuar o login na aplicação.  
 
-**UC11 - Manter Admininstradores**  
+**UC10 - Manter Administradores**  
 <p align ="justify">O caso de uso é destinado ao administrador. Através dele é possível gerenciar as contas de administradores na aplicação.
 
 ## 5) Visão Lógica  
