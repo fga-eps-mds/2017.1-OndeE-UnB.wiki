@@ -86,7 +86,7 @@
 
 ### Sprint 06
 - [x] [US44](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/108) -  Nome prédios e salas
-- [x] [US45](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/109) -  Form para reportar bug
+- [ ] [US45](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/109) -  Form para reportar bug
 - [x] [US43](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/105) -  Proteção de Erro (Confirmação)
 - [x] [US42](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/104) -  Notificação
 - [x] [US41](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/103) -  Identificar Edifício por Imagem (Clique)
