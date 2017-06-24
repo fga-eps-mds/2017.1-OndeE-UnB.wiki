@@ -36,7 +36,6 @@
 | [__[US43]__ Proteção de Erro (Confirmação)](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/105)                |        |
 | [__[US44]__ Nome prédios e salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/108)                          |        |
 | [__[US45]__ Form para reportar bug](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/109)                        |        |
-
 | Histórias Técnicas                                                                                                                        | Pontos |
 |-------------------------------------------------------------------------------------------------------------------------------------------|--------|
 | [__[TS01]__ Refatorar Plano de Gerência de Configuração de Software](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/56)           |        |
