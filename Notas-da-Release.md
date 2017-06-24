@@ -7,6 +7,8 @@
   * [Sprint 5](#sprint-05)
   * [Sprint 6](#sprint-06)
   * [Sprint 7](#sprint-07)
+* [Processo](#processo)
+* [Código](#codigo)
 
 
 ## Issues 
@@ -83,3 +85,7 @@
 ### Sprint 06
 
 ### Sprint 07
+
+## Processo 
+
+## Código 
