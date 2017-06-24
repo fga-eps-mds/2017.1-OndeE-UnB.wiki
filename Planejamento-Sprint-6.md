@@ -44,9 +44,6 @@ O objetivo dessa _sprint_ é fazer todas as últimas entregas de valor. As hist�
 * [__[US43]__ Estilização do mapa](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/107)
 * [__[US01]__ Inserir Edifícios Reais](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/34)
 
-### Histórias Técnicas
-
--
 
 #### **Dívidas Técnicas**
 
