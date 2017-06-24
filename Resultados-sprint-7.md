@@ -14,6 +14,7 @@ Essa sprint foi baseada em histórias de melhorias do código como correção de
 |[__[US49]__ Cadastrar Salas PAT](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/113)|:white_check_mark:|
 |[__[US48]__ Cadastrar Salas PJC](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/112)|:white_check_mark:|
 |[__[US47]__ Cadastrar Salas ICC Sul](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/111)|:white_check_mark:|
+|[__[TS11]__ Refatorar Testes de Model e Controller](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/89)|:white_check_mark:|
 
 ### 3. Burndown Chart
 
