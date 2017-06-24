@@ -58,3 +58,6 @@ Para determinar a porcentagem de cobertura de testes foi utilizado o coveralls. 
 A equipe entrou em um consenso sobre a coleta de métricas relacionadas ao código. Como todas as principais funcionalidades do código foram implementadas na liguagem Javascript, optou-se por coletar métricas apenas dessa linguagem, visto que o código Ruby implementado não apresentaria nada muito relevante.
 
 Houve uma dificuldade em encontrar uma ferramenta que analisasse o código Javascript e trouxesse resultados interessantes para a equipe. O plato, ferramenta que a equipe utiliza, traz alguns resultados interessantes que foram analisados a cada sprint para ajudar na tomada de decisão para melhoria de código.
+
+## Velocity
+![Imgur](http://i.imgur.com/JDCTy8T.png)
