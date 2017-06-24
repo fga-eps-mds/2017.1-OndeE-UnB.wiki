@@ -1,9 +1,16 @@
-1. Issues
-* [Sprint 0](#sprint-0)
+1. [Issues](#issues)
+* 1.1 [Sprint 0](#sprint-0)
+* 1.1 [Sprint 1](#sprint-1)
+* 1.2 [Sprint 2](#sprint-2)
+* 1.3 [Sprint 3](#sprint-3)
+* 1.4 [Sprint 4](#sprint-4)
+* 1.5 [Sprint 5](#sprint-5)
+* 1.6 [Sprint 6](#sprint-6)
+* 1.7 [Sprint 7](#sprint-7)
 
 
-
-1. ### Sprint 0
+## Issues 
+### Sprint 0
 [v0.1-alpha](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/tree/v0.1-alpha)
 
 - [x] [TS01](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/56) - Refatorar Plano de Qualidade e Relatório de Extração das Métricas
