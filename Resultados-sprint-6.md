@@ -3,16 +3,6 @@
 
 ### 2. Resumo da Sprint
 
-| Pontos Positivos                                                    | Pontos Negativos                | Pontos de Melhoria                        |
-|---------------------------------------------------------------------|---------------------------------|-------------------------------------------|
-| Projeto mais completo                                               | Ausência de membros nos rituais | Consertar bugs                            |
-| Sprint planejado de acordo com a realidade da equipe (Campus Party) | Devel quebrada                  | Melhorar wiki                             |
-| Pareamento                                                          | Reunião em dia anormal          | Histórias mais curtas por motivo da curta |
-| Equipe comuncativa e pró-ativa                                      | Bugs                            |                                           |
-
-
-
-
 ### 3. Burndown Chart
 
 
@@ -23,9 +13,12 @@
 
 ### 5. Retrospectiva da Sprint
 
-| Pontos Positivos            | Pontos Negativos                | Pontos de Melhoria                                               |
-|--------------------|-----------------------|--------------------------------------|
-
+| Pontos Positivos                                                    | Pontos Negativos                | Pontos de Melhoria                        |
+|---------------------------------------------------------------------|---------------------------------|-------------------------------------------|
+| Projeto mais completo                                               | Ausência de membros nos rituais | Consertar bugs                            |
+| Sprint planejado de acordo com a realidade da equipe (Campus Party) | Devel quebrada                  | Melhorar wiki                             |
+| Pareamento                                                          | Reunião em dia anormal          | Histórias mais curtas por motivo da curta |
+| Equipe comuncativa e pró-ativa                                      | Bugs                            |                                           |
 ### 6. Métricas
 
 
