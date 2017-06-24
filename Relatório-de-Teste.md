@@ -23,7 +23,7 @@
 
 | Caso de Teste  | Entrada  | Resultado esperado  | Resultado obtido  | Status  |
 |:-:|---|---|---|---|
-|  TC01_01 |  Acrônimo Válido Ex. ICC | O edifício é cadastrado no banco de dados  |  Edifício cadastrado | Êxito  |
+|  TC01_01 |  Acrônimo Válido Ex: ICC | O edifício é cadastrado no banco de dados  |  Edifício cadastrado | Êxito  |
 | TC01_02  | Acrônimo inválido Ex: Instituto de alguma coisa   | O sistema irá mostrar que o acrônimo inserido é inválido e solicita o dado novamente  |  Uma mensagem de erro de acrônimo inválido | Êxito  |
 |  TC01_01 |  Nome Válido | O edifício é cadastrado no banco de dados  | Edifício cadastrado  | Êxito  |
 | TC01_02  | Nome Inválido  |  O sistema irá mostrar que o nome inserido é inválido e solicita o dado novamente | Uma mensagem de erro de nome inválido  | Êxito  |
