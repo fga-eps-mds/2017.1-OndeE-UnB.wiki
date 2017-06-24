@@ -10,7 +10,7 @@
 * [_Metodologia Aplicada_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Metodologia-Aplicada)
 * [_Release Notes_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Notas-da-Release)
 * [_Postmortem_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Postmortem-R2)
-* [Resultados Gerais de Métricas_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Resultados-Gerais-de-Métricas)
+* [_Resultados Gerais de Métricas_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Resultados-Gerais-de-Métricas)
 
 
 ## Sprints
