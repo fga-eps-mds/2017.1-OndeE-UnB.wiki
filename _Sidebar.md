@@ -8,7 +8,7 @@
 * [_EVM_](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/Earned-Value-Management-(EVM))
 * [_Product Backlog_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Product-Backlog)
 * [_Metodologia Aplicada_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Metodologia-Aplicada)
-* [_Notas da Release_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Notas-R2)
+* [_Notas da Release_](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki/Notas-da-Release)
 
 ## Sprints
 
