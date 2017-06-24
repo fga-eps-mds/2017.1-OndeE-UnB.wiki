@@ -85,5 +85,20 @@
 - [x] [TS10](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/87) -  Refatorar Arquivo de Rotas (Js)
 
 ### Sprint 06
+- [x] [US44](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/108) -  Nome prédios e salas
+- [x] [US45](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/109) -  Form para reportar bug
+- [x] [US43](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/105) -  Proteção de Erro (Confirmação)
+- [x] [US42](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/104) -  Notificação
+- [x] [US41](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/103) -  Identificar Edifício por Imagem (Clique)
+- [x] [US59](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/107) -  Estilização do mapa
+- [x] [US01](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/34) -  Inserir Edifícios Reais
 
 ### Sprint 07
+- [x] [US54](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/131) -  Novos tipos de sala
+- [x] [US53](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/130) -  Colocar Logo
+- [x] [US52](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/129) -  Cadastrar Salas ICC Central
+- [x] [US51](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/128) -  Cadastrar Salas ICC Norte
+- [x] [US50](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/127) -  Manter Novos Pontos
+- [x] [US49](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/113) -  Cadastrar Salas PAT
+- [x] [US48](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/112) -  Cadastrar Salas PJC
+- [x] [US47](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/111) -  Cadastrar Salas ICC Sul
