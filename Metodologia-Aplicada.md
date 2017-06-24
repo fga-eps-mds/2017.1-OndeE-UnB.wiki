@@ -23,6 +23,17 @@
 
 <p align="justify">Dois artefatos foram produzidos e gerenciados pelo Product Owner: o Product Backlog, que contém todas as histórias derivadas, e o Backlog da Sprint, com as histórias planejadas para a Sprint atual.
 
+### Pontuação das Histórias
+
+<p align="justify">Para a pontuação das histórias foi realizada a técnica do Planning Poker, realizada pela ferramenta Scrum Time.
+
+[![Captura de tela de 2017-06-24 16-08-05.png](https://s2.postimg.org/kkllmqc21/Captura_de_tela_de_2017-06-24_16-08-05.png)](https://postimg.org/image/rb22w5z7p/)
+
+A pontuação foi pensada em cada ponto como uma duração de 2 horas, o que explica a nossa pontuação decimal de algumas histórias. Usamos a sequência default do programa (0, 1/2, 1, 2, 3, 5, 8, 13, 20 ... 200), pois ela se adequou bem a pontuação horária da equipe.
+
+[![Captura de tela de 2017-06-24 16-08-28.png](https://s1.postimg.org/xvsh4qbmn/Captura_de_tela_de_2017-06-24_16-08-28.png)](https://postimg.org/image/xj12yjtcr/)
+
+
 ### Duração das Sprints
 
 <p align="justify">Conforme solicitado na disciplina, foram executadas Sprints com duração de uma semana cada.
