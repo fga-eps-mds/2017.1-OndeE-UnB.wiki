@@ -24,7 +24,7 @@
 
 
 ### 7. Quadro de Conhecimento
-
+[![Captura de tela de 2017-06-24 12-23-08.png](https://s17.postimg.org/tijs4mdwf/Captura_de_tela_de_2017-06-24_12-23-08.png)](https://postimg.org/image/4citxscm3/)
 
 ###### Legenda
 
