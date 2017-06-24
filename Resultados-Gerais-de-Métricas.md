@@ -59,5 +59,5 @@ A equipe entrou em um consenso sobre a coleta de métricas relacionadas ao códi
 
 Houve uma dificuldade em encontrar uma ferramenta que analisasse o código Javascript e trouxesse resultados interessantes para a equipe. O plato, ferramenta que a equipe utiliza, traz alguns resultados interessantes que foram analisados a cada sprint para ajudar na tomada de decisão para melhoria de código.
 
-## Velocity
+## Velocity Geral
 ![Imgur](http://i.imgur.com/JDCTy8T.png)
