@@ -2,9 +2,9 @@
 
 Foi a primeira sprint de duas semanas e a equipe trabalhou bem.
 
-Optou-se por colocar um membro com mais conhecimento das linguagens e framework utilizados como scrum master, para que assim ele pudesse auxiliar duplas de pareamento no desenvolvimento de suas estórias, aumentando o nível de conhecimento da equipe nas tecnologias utilizadas.
+Optou-se por colocar um membro com mais conhecimento das linguagens e framework utilizados como scrum master, para que  ele pudesse auxiliar duplas de pareamento no desenvolvimento de suas histórias, aumentando o nível de conhecimento da equipe nas tecnologias utilizadas.
 
-Algumas estórias não foram entregues por motivo de saúde dos membros envolvidos. Estes membros não puderam comparecer à reunião de fechamento da sprint e, portanto, optou-se por não aceitá-las e trocar os responsáveis por elas.
+Algumas histórias não foram entregues por motivo de saúde dos membros envolvidos. Estes membros não puderam comparecer à reunião de fechamento da sprint e, portanto, optou-se por não aceitá-las e trocar os responsáveis por elas.
 
 ### 2. Resumo da Sprint
 
@@ -69,7 +69,7 @@ Em relação à quantidade de linhas, o arquivo de rotas (routes.js) apresentou 
 
 Em relação à complexidade, apenas o arquivo de rotas (routes.js) apresentou problemas e a equipe ainda decidiu por não realizar nenhuma ação pela mesma razão citada acima.
 
-Já em relação à quantidade de linhas por arquivo, a equipe de gerência percebeu que modularizações poderiam ser realizadas para facilicar a manutenção e a leitura do código, deixando também mais fácil de testá-lo.
+Já em relação à quantidade de linhas por arquivo, a equipe de gerência percebeu que poderiam ser realizadas modularizações para facilicar a manutenção e a leitura do código, deixando também mais fácil de testá-lo.
 
 ### 7. Quadro de Conhecimento
 [![Captura de tela de 2017-06-04 22-55-01.png](https://s9.postimg.org/y6lwjix1b/Captura_de_tela_de_2017-06-04_22-55-01.png)](https://postimg.org/image/5tqet2baz/)
