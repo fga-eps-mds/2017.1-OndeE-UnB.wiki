@@ -5,7 +5,7 @@
 | 02/04/2017 | 0.1    | Início do Documento.                                                                                                                                  | Stéfane Souza |
 | 03/04/2017 | 0.2    | Casos de Teste de UC01, UC07, UC08.                                                                                                                                 | Stéfane Souza |
 | 06/04/2017 | 0.3    | Casos de Teste de UC02, UC03, UC04, UC05, UC06.                                                                                                                                  | Stéfane Souza |
-| 18/04/2017 | 0.4    | Caso de Teste de UC09, UC10, UC11                                                                                                                                  | Stéfane Souza |
+| 18/04/2017 | 0.4    | Caso de Teste de UC09, UC10                                                                                                                                  | Stéfane Souza |
 
 ***
 
