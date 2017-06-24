@@ -9,7 +9,7 @@
 
 ***
 
-## Índice
+# Índice
 
 - UC01 - [Manter Edifícios](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/Manter-Edif%C3%ADcios)
 - UC02 - [Manter Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/Manter-Salas)
