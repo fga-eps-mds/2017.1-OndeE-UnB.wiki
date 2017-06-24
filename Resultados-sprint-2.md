@@ -14,6 +14,14 @@ Após a realização de um treinamento de testes em javascript, mais precisament
 |[__[US12]__ Cadastrar Departamentos](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/36)|:x:|
 |[__[US17]__ Cadastro de Administradores](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/41)|:x:|
 
+### Histórias Não Concluídas
+* [US07] - Cadastrar Salas
+   * História não foi concluída por motivos de saúde dos membros responsáveis. 
+* [US12] - Cadastrar Departamentos
+   * História não foi concluída porque a funcionalidade e os testes não estavam prontos. 
+* [US17] - Cadastro de Administradores 
+   * História não foi concluída por falta de testes de aceitação.
+
 ### 3. Burndown Chart
 
 ![Imgur](http://i.imgur.com/FdUHBjG.png)
