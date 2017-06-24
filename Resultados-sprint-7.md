@@ -31,11 +31,9 @@
 | Algumas histórias de última hora     |                                 |
 | Pareamento                           |                                 |
 
-<p align ="justify"> Nessa Sprint optou-se por não utilizar a coluna de Ações, pois elas servem para nos guiar para outra sprint e como essa é a última sprint do projeto, foi realizado uma retrospectiva geral do projeto. Ela está encontrada no [PostMortem](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/Postmortem-R2).
+Nessa Sprint optou-se por não utilizar a coluna de Ações, pois elas servem para nos guiar para outra sprint e como essa é a última sprint do projeto, foi realizado uma retrospectiva geral do projeto. Ela está encontrada no [Post Mortem](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/Postmortem-R2).
 
 ### 6. Métricas
-
-
 
 ### 7. Quadro de Conhecimento
 [![Captura de tela de 2017-06-24 12-24-23.png](https://s7.postimg.org/rpj9fyzdn/Captura_de_tela_de_2017-06-24_12-24-23.png)](https://postimg.org/image/99ysikl93/)
