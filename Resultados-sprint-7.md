@@ -3,6 +3,17 @@
 
 ### 2. Resumo da Sprint
 
+| Histórias |  Status |
+| ------- |  :----: |
+|[__[US54]__ Novos tipos de sala](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/131)|:white_check_mark:|
+|[__[US53]__ Colocar Logo](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/130)|:white_check_mark:|
+|[__[US52]__ Cadastrar Salas ICC Central](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/129)|:white_check_mark:|
+|[__[US51]__ Cadastrar Salas ICC Norte](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/128)|:white_check_mark:|
+|[__[US50]__ Manter Novos Pontos](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/127)|:white_check_mark:|
+|[__[US49]__ Cadastrar Salas PAT](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/113)|:white_check_mark:|
+|[__[US48]__ Cadastrar Salas PJC](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/112)|:white_check_mark:|
+|[__[US47]__ Cadastrar Salas ICC Sul](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/111)|:white_check_mark:|
+
 ### 3. Burndown Chart
 
 ### 4. Velocity
