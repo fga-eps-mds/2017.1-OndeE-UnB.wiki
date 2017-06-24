@@ -1,5 +1,5 @@
 1. Issues
-* [Sprint 0](### Sprint 0)
+* [Sprint 0](#sprint-0)
 
 
 
