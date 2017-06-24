@@ -49,4 +49,4 @@ Nessa Sprint optou-se por não utilizar a coluna de Ações, pois elas servem pa
 
 ### 9. Decisões e Comentários
 
-Percebe-se que deixar para popular o banco no final foi uma das melhores estratégias, uma vez que ocorreria muito retrabalho com isso. Durante todo o projeto houveram modificações com validações no banco e nas models. Utilizar o final do projeto para isso foi importante pois nos concentramos e inserir informações que marcaram o diferencial do nosso software como os horários das salas.
+Percebeu-se que deixar para popular o banco no final foi uma das melhores estratégias, uma vez que ocorreria muito retrabalho com isso. Durante todo o projeto houveram modificações com validações no banco e nas models. Utilizar o final do projeto para isso foi importante pois nos concentramos em inserir informações que marcaram o diferencial do nosso software como os horários das salas.
