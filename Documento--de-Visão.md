@@ -261,12 +261,5 @@ Baixa: Seria bom que houvesse na aplicação.
 
 ### 5.2 Requisitos Não Funcionais
 
-| Identificação | Descrição | Prioridade |
-|---------------|-----------|------------|
-| RNF01         | O sistema deve funcionar nos navegadores mais utilizados do mercado, tais como Firefox e Chrome. | Alta |
-| RNF02         | O sistema deverá ter interface responsiva, para que o usuário consiga usá-lo dispositivos móveis. | Alta |
-| RNF03         | O sistema deverá estar em português. | Média |
-
-As prioridades dos requisitos não funcionais são definidos como:  
-Alta - Essencial para o correto funcionamento da apliação;  
-Média - Auxilia na melhora da experiência do usuário da aplicação;    
+- [Requisitos Não Funcionais](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7-interfaces)
+  
