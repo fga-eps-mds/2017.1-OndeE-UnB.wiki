@@ -1,6 +1,6 @@
 ![logo](http://i.imgur.com/1JoexLG.png)
 
-#### [Onde É UnB - Início](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki)
+* [Início](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki)
 ***
 ## Release 2
 
