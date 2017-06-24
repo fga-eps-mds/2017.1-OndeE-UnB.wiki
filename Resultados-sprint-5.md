@@ -37,7 +37,9 @@ equipe anda amadurecendo no decorrer do projeto.
 |[__[TS11]__ Refatorar Testes de Model e Controller](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/89)|:x:|
 |[__[TS10]__ Refatorar Arquivo de Rotas (Js) ](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/87)|:white_check_mark:|
 
-
+### Histórias Não Concluídas
+* [TS11] Refatorar Testes de Model e Controller
+    * Os testes de model foram feitos, porém, um dos integrantes estava com problemas de saúde e o teste de controller não foi entregue.
 
 
 ### 3. Burndown Chart
