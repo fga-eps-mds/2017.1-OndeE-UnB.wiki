@@ -17,7 +17,7 @@ Nessa _sprint_ foram entregues as últimas funcionalidades do sistema. A equipe 
 
 ### 3. Burndown Chart
 
-![Imgur](http://i.imgur.com/Jb4lTQn.png)
+![Imgur](http://i.imgur.com/p2jkKY8.png)
 
 ### 4. Velocity
 [![Captura de tela de 2017-06-24 10-42-42.png](https://s16.postimg.org/gpawrhbc5/Captura_de_tela_de_2017-06-24_10-42-42.png)](https://postimg.org/image/hetp3ubvl/)
