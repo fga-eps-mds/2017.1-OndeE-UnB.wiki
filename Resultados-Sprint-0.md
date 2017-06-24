@@ -57,4 +57,4 @@ Como não foi implementada nenhuma funcionalidade em termos de código, as métr
 
 ### 8. Decisões e Comentários
 
-<p align=justify>Tendo em vista a refatoração do código foi observado a partir do resultado de métricas uma melhora na manutenibilidade do código, adotando uma folha de estilo do grupo. Para a próxima Sprint vamos monitorar melhor o quadro de conhecimentos para o pareamento da equipe e planejar melhor a sprint pois a equipe ainda está se adaptando ao ágil. 
+<p align=justify>Tendo em vista a refatoração do código, foi observado a partir do resultado de métricas uma melhora na manutenibilidade do código, adotando uma folha de estilo do grupo. Para a próxima Sprint vamos monitorar melhor o quadro de conhecimentos para o pareamento da equipe e planejar melhor a sprint pois a equipe ainda está se adaptando ao ágil. 
