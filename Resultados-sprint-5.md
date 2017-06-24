@@ -28,14 +28,14 @@ equipe anda amadurecendo no decorrer do projeto.
 
 | Histórias |  Status |
 | ------- |  :----: |
-|[US38] Tutorial|:white_check_mark:|
-|[US37] Autocomplete no Formulário de Rotas|:white_check_mark:|
-|[US35] Logo do Sistema|:white_check_mark:|
-|[US28] Disponibilizar dados MatriculaWeb|:white_check_mark:|
-|[US40] Traduzir instruções das rotas|:white_check_mark:|
-|[US39] Visualizar Informações de Salas|:white_check_mark:|
-|[TS11] Refatorar Testes de Model e Controller|:x:|
-|[TS10] Refatorar Arquivo de Rotas (Js)|:white_check_mark:|
+|[__[US38]__ Tutorial ](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/86)|:white_check_mark:|
+|[__[US37]__ Autocomplete no Formulário de Rotas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/72)|:white_check_mark:|
+|[__[US35]__ Logo do Sistema](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/70)|:white_check_mark:|
+|[__[US28]__ Disponibilizar dados matricula web](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/pull/119)|:white_check_mark:|
+|[__[US40]__ Traduzir instruções das rotas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/83)|:white_check_mark:|
+|[__[US39]__ Visualizar Informações de Salas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/88)|:white_check_mark:|
+|[__[TS11]__ Refatorar Testes de Model e Controller](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/89)|:x:|
+|[__[TS10]__ Refatorar Arquivo de Rotas (Js) ](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/87)|:white_check_mark:|
 
 
 
