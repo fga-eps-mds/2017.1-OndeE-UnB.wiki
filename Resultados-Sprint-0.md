@@ -6,11 +6,11 @@
 
 | Histórias |  Status |
 | ------- |  :----: |
-|TS01 - Refatorar Plano de Qualidade e Relatório de Extração das Métricas|:white_check_mark:|
-|TS02 - Refatorar Plano de Gerência de Configuração de Software|:white_check_mark:|
-|TS03 - Mapeamento da UnB|:white_check_mark:|
-|TS04 - Refatorar Código|:white_check_mark:|
-|TS07 - Teste Javascript|:x:|
+|[__[TS01]__ Refatorar Plano de Gerência de Configuração de Software](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/56) |:white_check_mark:|
+|[__[TS02]__ Refatorar Plano de Qualidade e Relatório de Extração das Métricas](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/55) |:white_check_mark:|
+|[__[TS03]__ Mapeamento da UnB](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/52)|:white_check_mark:|
+|[__[TS04]__ Refatorar Código](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/53)|:white_check_mark:|
+|[__[TS07]__ Teste Javascript](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/54)|:x:|
 
 ### 3. Burndown Chart
 
