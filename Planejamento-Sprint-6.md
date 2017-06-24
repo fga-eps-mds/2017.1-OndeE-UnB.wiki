@@ -8,11 +8,11 @@
 ***
 ## 1. Resumo
 
-Tomando a experiência da _sprint_ anterior, a equipe decidiu não definir mais tarefas e pontuá-las porque não tivemos um bom proveito dessa atividade. Para que desse certo, teríamos que ter um acompanhamento de perto da conclusão de cada tarefa e a comunicação constante com o _Tracker_ da _sprint_. A prática não foi seguida à risca e apenas diminuiu a produtividade da equipe, mesmo que pouco.
+<p align ="justify"> Tomando a experiência da _sprint_ anterior, a equipe decidiu não definir mais tarefas e pontuá-las porque não tivemos um bom proveito dessa atividade. Para que desse certo, teríamos que ter um acompanhamento de perto da conclusão de cada tarefa e a comunicação constante com o _Tracker_ da _sprint_. A prática não foi seguida à risca e apenas diminuiu a produtividade da equipe, mesmo que pouco.
 
-A equipe também teve dificuldades em realizar o TDD e por isso essa prática foi descartada. Ao perceber que realizar o teste antes da funcionalidade tomaria muito tempo e isso impactaria numa possível não entrega de valor na _sprint_, alguns membros decidiram realizar o TDD apenas em pequenas partes do código. Assim, tivemos todas as histórias entregues e alguma experiência, mesmo que mínima, sobre o TDD.
+<p align ="justify"> A equipe também teve dificuldades em realizar o TDD e por isso essa prática foi descartada. Ao perceber que realizar o teste antes da funcionalidade tomaria muito tempo e isso impactaria numa possível não entrega de valor na _sprint_, alguns membros decidiram realizar o TDD apenas em pequenas partes do código. Assim, tivemos todas as histórias entregues e alguma experiência, mesmo que mínima, sobre o TDD.
 
-Optamos por realizar uma _sprint_ com uma duração maior porque teremos feriado no próximo fim de semana e alguns membros da equipe estarão participando da _Campus Party_.
+<p align ="justify"> Optamos por realizar uma _sprint_ com uma duração maior porque teremos feriado no próximo fim de semana e alguns membros da equipe estarão participando da _Campus Party_.
 
 * **Data do Início da Sprint:** 10/06/2017
 * **Data do Fim da Sprint:** 19/06/2017
@@ -24,7 +24,7 @@ Optamos por realizar uma _sprint_ com uma duração maior porque teremos feriado
 
 ## 2. Objetivo
 
-O objetivo dessa _sprint_ é fazer todas as últimas entregas de valor. As histórias são mais simples e servem como um polimento para a aplicação. Ao final dessa _sprint_ teremos todas as funcionalidades entregues.
+<p align ="justify"> O objetivo dessa _sprint_ é fazer todas as últimas entregas de valor. As histórias são mais simples e servem como um polimento para a aplicação. Ao final dessa _sprint_ teremos todas as funcionalidades entregues.
 
 ## 3. Papéis
 
