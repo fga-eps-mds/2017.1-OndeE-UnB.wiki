@@ -1,30 +1,28 @@
 ### 1. Relato da Sprint
 
 De posse de todos os dados colhidos sobre a sprint 5 e as
-decisões tomadas para a própria pôde-se observar vários pontos. Dentre tais pontos
+decisões tomadas para a própria, pôde-se observar vários pontos, dentre os quais
 percebeu-se que a equipe conseguiu entregar a maioria da pontuação planejada
 mesmo com o número de pontos no backlog da sprint maior que que o indicado
 pelo Velocity. Viu-se também que a decisão de pontuar as tasks dentro de uma
-história, dividir a história em pedaços ainda menores, não foi aplicada como
-esperado sendo, assim, uma ação para próxima sprint aplicar de uma  forma
+história e dividir a história em pedaços ainda menores não foi aplicada como
+esperado, sendo uma ação para próxima sprint aplicar de uma  forma
 melhor tal tarefa. Observou-se também que a prática do TDD não foi produtiva
 para a equipe. Isso alcança o que era esperado, em teoria, já que o TDD é visto
 como uma boa prática para equipes maduras na metodologia XP o que não é o
 caso desta.
 
 Os objetivos citados no planejamento da sprint 5 foram alcançados
-da melhor forma exceto a história de refatoramento dos testes de model e controller. Sendo,
-assim, mais um indicativo de que a equipe está fraca na codificação de testes em geral surgindo,
-então, mais uma solução a ser encontrada para as próximas sprints.
+da melhor forma, exceto a história de refatoramento dos testes de model e controller. Sendo mais um indicativo de que a equipe está fraca na codificação de testes em geral, surgindo mais uma solução a ser encontrada para as próximas sprints.
 
-Já, sobre o sistema em si, pôde-se ver que o próprio está mais próximo
+Já sobre o sistema em si, pôde-se ver que o próprio está mais próximo
 do planejado para a release 2. As falhas de usabilidade encontradas ou citadas como
 feedbacks de pessoas fora da equipe foram devidamente corrigidas e uma reunião com o cliente
 foi marcada para validação das próprias.
 
-Para concluir destaca-se, então, que o projeto está chegando ao fim
+Para concluir destaca-se que o projeto está chegando ao fim
 e que, comparando os resultados atuais com os das sprints passadas, é possivel ver que a
-equipe anda amadurecendo no decorrer do projeto.
+equipe está amadurecendo no decorrer do projeto.
 
 
 ### 2. Resumo da Sprint
