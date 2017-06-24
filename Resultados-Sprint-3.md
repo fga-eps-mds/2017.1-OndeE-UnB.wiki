@@ -30,6 +30,12 @@ Algumas estórias não foram entregues por motivo de saúde dos membros envolvid
 |[__[US24]__ Remover Bicicletário](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/48)|:white_check_mark:|
 |[__[US25]__ Listar Administrador](https://github.com/fga-gpp-mds/2017.1-OndeE-UnB/issues/49)|:white_check_mark:|
 
+### Histórias Não Concluídas
+* [US07] - Cadastrar Salas e [US08] - Visualizar Salas
+   * Dificuldades técnicas e saúde de um dos integrantes impossibilitaram a entrega dessas histórias.
+* [US09] - Editar Salas e [US10] - Excluir Salas
+   * Problema de saúde dos dois integrantes impossibilitaram a entrega dessas histórias.
+
 ### 3. Burndown Chart
 
 ![Imgur](http://i.imgur.com/85ev3dS.png)
